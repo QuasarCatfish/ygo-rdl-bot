@@ -163,7 +163,8 @@
 			"Gavin Sogetsu Duel Reward",
 			"Asana Mutsuba Duel Reward",
 			"Yudias Velgear Duel Reward",
-			"Asaka Mutsuba Duel Reward"
+			"Asaka Mutsuba Duel Reward",
+			"Celestia Noodlina Duel Reward"
 		]
 	},
 	{
@@ -386,7 +387,8 @@
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
 			"Yuro Goha Starter Deck",
 			"Saburamen Starter Deck",
-			"Asaka Mutsuba Starter Deck"
+			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck"
 		]
 	},
 	{
@@ -464,9 +466,11 @@
 			"Zuwijo Zwil Velgear Starter Deck",
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
 			"Immi Imimi Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Lucidien \"Luke\" Kallister Duel Reward",
 			"Mimi Imimi Duel Reward",
-			"Yudias Velgear Duel Reward"
+			"Yudias Velgear Duel Reward",
+			"The Lukeman Duel Reward"
 		]
 	},
 	{
@@ -512,6 +516,7 @@
 		"cardObtain": [
 			"Lucidien \"Luke\" Kallister Level Up Reward",
 			"Lucidien \"Luke\" Kallister Duel Reward",
+			"The Lukeman Duel Reward",
 			"GR Festival Special Pack Vol.01",
 			"WCS Qualifiers Special Pack Vol.01 (Rush)"
 		]
@@ -968,7 +973,8 @@
 			"Zuwijo Zwil Velgear Starter Deck",
 			"Yuka Goha Starter Deck",
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
-			"Saburamen Starter Deck"
+			"Saburamen Starter Deck",
+			"Celestia Noodlina Starter Deck"
 		]
 	},
 	{
@@ -1214,7 +1220,8 @@
 			"Yuka Goha Starter Deck",
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
 			"Immi Imimi Starter Deck",
-			"Saburamen Starter Deck"
+			"Saburamen Starter Deck",
+			"Celestia Noodlina Starter Deck"
 		]
 	},
 	{
@@ -1327,6 +1334,7 @@
 			"Lucidien \"Luke\" Kallister Duel Reward",
 			"Yuro Goha Duel Reward",
 			"Asaka Mutsuba Duel Reward",
+			"The Lukeman Duel Reward",
 			"Tag Duel Tournament",
 			"GR Festival Special Pack Vol.01",
 			"WCS Qualifiers Special Pack Vol.01 (Rush)"
@@ -1551,6 +1559,7 @@
 			"Yuro Goha Starter Deck",
 			"Saburamen Starter Deck",
 			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Yuga Ohdo Duel Reward",
 			"Asana Mutsuba Duel Reward",
 			"Saburamen Duel Reward",
@@ -1559,8 +1568,19 @@
 			"Tiadosia \"Tiger\" Kallister Duel Reward",
 			"Immi Imimi Duel Reward",
 			"Yuro Goha Duel Reward",
-			"Asaka Mutsuba Duel Reward"
+			"Asaka Mutsuba Duel Reward",
+			"Celestia Noodlina Duel Reward"
 		]
+	},
+	{
+		"id": 15228,
+		"name": "Mountain",
+		"cardType": "FIELD",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "While this card is face-up in the Field Zone, face-up Dragon, Winged Beast, and Thunder Type monsters on the field gain 200 ATK/DEF.",
+		"rarity": "NPC"
 	},
 	{
 		"id": 15229,
@@ -1617,9 +1637,11 @@
 			"Yuro Goha Starter Deck",
 			"Saburamen Starter Deck",
 			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Lucidien \"Luke\" Kallister Duel Reward",
 			"Roa Kassidy Duel Reward",
-			"Yuamu Ohdo Duel Reward"
+			"Yuamu Ohdo Duel Reward",
+			"The Lukeman Duel Reward"
 		]
 	},
 	{
@@ -1736,6 +1758,7 @@
 		"id": 15410,
 		"name": "Dark Magician",
 		"cardType": "NORMAL",
+		"cardStyle": "ORIGINAL",
 		"effectType": "NORMAL",
 		"isLegend": true,
 		"effect": "The ultimate wizard in terms of attack and defense.",
@@ -1847,6 +1870,7 @@
 			"Asaka Mutsuba Starter Deck",
 			"Roa Kassidy Duel Reward",
 			"Yuamu Ohdo Duel Reward",
+			"Celestia Noodlina Duel Reward",
 			"GR Festival Special Pack Vol.01",
 			"GR Festival Special Pack Vol.02",
 			"WCS Qualifiers Special Pack Vol.01 (Rush)",
@@ -2078,6 +2102,7 @@
 			"Immi Imimi Starter Deck",
 			"Yuro Goha Starter Deck",
 			"Saburamen Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Gavin Sogetsu Duel Reward",
 			"Mimi Imimi Duel Reward",
 			"Asana Mutsuba Duel Reward",
@@ -2493,6 +2518,19 @@
 		]
 	},
 	{
+		"id": 15446,
+		"name": "Road Magic - Tectonic Shift",
+		"cardType": "SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have a face-up Level 7 or higher Spellcaster Type monster on your field and a monster with 100 ATK is in your Graveyard, send 1 EARTH Attribute monster from your hand to the Graveyard.",
+		"effect": "1 face-up monster on your opponent\u0027s field loses ATK equal to [the ATK of the monster with the highest ATK in your Graveyard] until the end of this turn.",
+		"rarity": "UR",
+		"cardObtain": [
+			"Yuga Ohdo Level Up Reward"
+		]
+	},
+	{
 		"id": 15447,
 		"name": "Lullabind",
 		"cardType": "SPELL",
@@ -2599,7 +2637,8 @@
 			"Romin Kassidy Duel Reward",
 			"Nail Saionji Duel Reward",
 			"Yuo Goha Duel Reward",
-			"Immi Imimi Duel Reward"
+			"Immi Imimi Duel Reward",
+			"The Lukeman Duel Reward"
 		]
 	},
 	{
@@ -3253,6 +3292,19 @@
 		"rarity": "NPC"
 	},
 	{
+		"id": 15661,
+		"name": "Scroll of Salutation",
+		"cardType": "TRAP",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "When your opponent Normal Summons a monster while you have 2 or more face-up Level 5 or higher monsters on your field.",
+		"effect": "Return 1 monster from your field to the owner\u0027s hand, also you can change all Attack Position monsters on your field to face-up Defense Position.",
+		"rarity": "UR",
+		"cardObtain": [
+			"Gavin Sogetsu Level Up Reward"
+		]
+	},
+	{
 		"id": 15662,
 		"name": "Hermit\u0027s Soul",
 		"cardType": "TRAP",
@@ -3689,7 +3741,10 @@
 		"isLegend": false,
 		"requirement": "None",
 		"effect": "Choose up to 2 face-up Level 2 or lower Psychic Type Normal Monsters on your field, and gain LP equal to [the total ATK of the chosen monsters].",
-		"rarity": "NPC"
+		"rarity": "SR",
+		"cardObtain": [
+			"Romin Kassidy Level Up Reward"
+		]
 	},
 	{
 		"id": 15685,
@@ -3870,14 +3925,17 @@
 		"effectType": "NORMAL",
 		"isLegend": false,
 		"effect": "Much more than just a child, this dragon is gifted with untapped power.",
-		"rarity": "NPC",
+		"rarity": "SR",
 		"monsterInfo": {
 			"level": 3,
 			"atk": 1200,
 			"def": 700,
 			"attribute": "WIND",
 			"race": "DRAGON"
-		}
+		},
+		"cardObtain": [
+			"Yuro Goha Level Up Reward"
+		]
 	},
 	{
 		"id": 15787,
@@ -3906,6 +3964,7 @@
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
 			"Saburamen Starter Deck",
 			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Roa Kassidy Duel Reward",
 			"Yuo Goha Duel Reward",
 			"Zuwijo Zwil Velgear Duel Reward",
@@ -3940,6 +3999,7 @@
 			"Maddox Sogetsu Starter Deck",
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
 			"Immi Imimi Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Romin Kassidy Duel Reward",
 			"Mimi Imimi Duel Reward",
 			"Nail Saionji Duel Reward",
@@ -4402,7 +4462,8 @@
 			"Lightspeed Voltcondor (Structure Deck)",
 			"Sevens New Road (Main Box)",
 			"Selection BOX Vol.02",
-			"Black Skulls Showdown (Deck Build Box)"
+			"Black Skulls Showdown (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -4598,7 +4659,8 @@
 		"cardObtain": [
 			"Genesis Maximum (Mini Box)",
 			"Selection BOX Vol.02",
-			"Black Skulls Showdown (Deck Build Box)"
+			"Black Skulls Showdown (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -4848,14 +4910,17 @@
 		"isLegend": false,
 		"requirement": "You have no other monsters on your field and have \"Femtron\" and \"Attron\" in your Graveyard.",
 		"effect": "Send this card from your field to the Graveyard and draw 2 cards. Then, place 2 cards from your hand on the bottom of your Deck in any order.",
-		"rarity": "NPC",
+		"rarity": "UR",
 		"monsterInfo": {
 			"level": 2,
 			"atk": 500,
 			"def": 100,
 			"attribute": "LIGHT",
 			"race": "CYBERSE"
-		}
+		},
+		"cardObtain": [
+			"Nail Saionji Level Up Reward"
+		]
 	},
 	{
 		"id": 15911,
@@ -5211,20 +5276,63 @@
 		}
 	},
 	{
+		"id": 15936,
+		"name": "Cosmic String Noodryad",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If \"Outer Space\" is face-up on the field, send 2 Pyro Type monsters from your hand to the Graveyard.",
+		"effect": "Destroy all face-up Level 7 or lower monsters on the field.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 8,
+			"atk": 2500,
+			"def": 1000,
+			"attribute": "DARK",
+			"race": "PYRO"
+		},
+		"cardObtain": [
+			"Celestia Noodlina Duel Reward"
+		]
+	},
+	{
+		"id": 15937,
+		"name": "Galaxy Topping Troll",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If \"Outer Space\" is face-up on the field, send the top card of your Deck to the Graveyard.",
+		"effect": "This card gains 600 ATK until the end of this turn.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1200,
+			"def": 1000,
+			"attribute": "DARK",
+			"race": "PYRO"
+		},
+		"cardObtain": [
+			"Celestia Noodlina Level Up Reward"
+		]
+	},
+	{
 		"id": 15938,
 		"name": "Cosmoscallion",
 		"cardType": "NORMAL",
 		"effectType": "NORMAL",
 		"isLegend": false,
 		"effect": "A maiden who freely drifts around the Milky Way like a shooting star. Countless people make wishes on her, but she dryly states that real dreams are the ones you can fulfill on your own.",
-		"rarity": "NPC",
+		"rarity": "SR",
 		"monsterInfo": {
 			"level": 4,
 			"atk": 400,
 			"def": 1400,
 			"attribute": "DARK",
 			"race": "PYRO"
-		}
+		},
+		"cardObtain": [
+			"Celestia Noodlina Level Up Reward"
+		]
 	},
 	{
 		"id": 15939,
@@ -5233,14 +5341,43 @@
 		"effectType": "NORMAL",
 		"isLegend": false,
 		"effect": "Which came first, space or the egg? This girl has an explosive imagination.",
-		"rarity": "NPC",
+		"rarity": "SR",
 		"monsterInfo": {
 			"level": 1,
 			"atk": 600,
 			"def": 0,
 			"attribute": "DARK",
 			"race": "PYRO"
-		}
+		},
+		"cardObtain": [
+			"Celestia Noodlina Level Up Reward"
+		]
+	},
+	{
+		"id": 15940,
+		"name": "Outer Space",
+		"cardType": "FIELD",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "While this card is face-up in the Field Zone, face-up Level 4 or lower monsters on the field lose 300 ATK/DEF.",
+		"rarity": "SR",
+		"cardObtain": [
+			"Celestia Noodlina Duel Reward"
+		]
+	},
+	{
+		"id": 15941,
+		"name": "Chashooting Star",
+		"cardType": "TRAP",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "When your opponent Normal Summons or Special Summons a Level 5 or higher monster face-up.",
+		"effect": "Gain LP equal to [the Level of 1 face-up Pyro Type monster on your field] x 200. Then, return it to the owner\u0027s hand.",
+		"rarity": "UR",
+		"cardObtain": [
+			"Celestia Noodlina Level Up Reward"
+		]
 	},
 	{
 		"id": 15942,
@@ -5316,7 +5453,9 @@
 			"Yuka Goha Starter Deck",
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
 			"Immi Imimi Starter Deck",
-			"Saburamen Starter Deck"
+			"Saburamen Starter Deck",
+			"Celestia Noodlina Starter Deck",
+			"Celestia Noodlina Duel Reward"
 		]
 	},
 	{
@@ -5471,11 +5610,13 @@
 			"Immi Imimi Starter Deck",
 			"Yuro Goha Starter Deck",
 			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Yuga Ohdo Duel Reward",
 			"Lucidien \"Luke\" Kallister Duel Reward",
 			"Yuhi Ohdo Duel Reward",
 			"Tiadosia \"Tiger\" Kallister Duel Reward",
 			"Yuro Goha Duel Reward",
+			"The Lukeman Duel Reward",
 			"Ranked Duels Reward Ticket"
 		]
 	},
@@ -6339,7 +6480,9 @@
 		"effect": "Inflict 300 damage to your opponent. Then, if you inflicted damage to your opponent by this effect, you can destroy 1 Spell/Trap Card on your opponent\u0027s field.",
 		"rarity": "SR",
 		"cardObtain": [
-			"Tag Duel Tournament"
+			"Tag Duel Tournament",
+			"Duel Capsule",
+			"Celestia Noodlina Duel Reward"
 		]
 	},
 	{
@@ -6506,7 +6649,10 @@
 		"isLegend": false,
 		"requirement": "When a Warrior Type monster on your field is destroyed in battle by an opponent\u0027s attack.",
 		"effect": "Special Summon 1 Warrior Type monster from your hand face-up to your field.",
-		"rarity": "NPC"
+		"rarity": "SR",
+		"cardObtain": [
+			"Tiadosia \"Tiger\" Kallister Level Up Reward"
+		]
 	},
 	{
 		"id": 16289,
@@ -6750,14 +6896,17 @@
 		"effectType": "NORMAL",
 		"isLegend": false,
 		"effect": "A deformed fiend under servitude to the king. It swallows all sound and deflects all bombardment.",
-		"rarity": "NPC",
+		"rarity": "UR",
 		"monsterInfo": {
 			"level": 7,
 			"atk": 0,
 			"def": 2600,
 			"attribute": "LIGHT",
 			"race": "FIEND"
-		}
+		},
+		"cardObtain": [
+			"Roa Kassidy Level Up Reward"
+		]
 	},
 	{
 		"id": 16311,
@@ -7250,7 +7399,8 @@
 		},
 		"cardObtain": [
 			"Transcendence Miragias (Super Mini Box)",
-			"Black Skulls Showdown (Deck Build Box)"
+			"Black Skulls Showdown (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -8923,14 +9073,17 @@
 		"isLegend": false,
 		"requirement": "Send 1 monster from your hand to the Graveyard.",
 		"effect": "Increase the Level of 1 face-up monster on your field by 1 until the end of this turn.",
-		"rarity": "NPC",
+		"rarity": "UR",
 		"monsterInfo": {
 			"level": 6,
 			"atk": 1600,
 			"def": 1200,
 			"attribute": "LIGHT",
 			"race": "FIEND"
-		}
+		},
+		"cardObtain": [
+			"Roa Kassidy Level Up Reward"
+		]
 	},
 	{
 		"id": 16692,
@@ -8968,6 +9121,19 @@
 			"attribute": "EARTH",
 			"race": "DINOSAUR"
 		}
+	},
+	{
+		"id": 16696,
+		"name": "Hypernova",
+		"cardType": "SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have 2 face-up Level 7 non-LIGHT Attribute Dragon Type monsters on your field.",
+		"effect": "Special Summon 1 LIGHT Attribute Dragon Type monster from your Graveyard face-up to your field.",
+		"rarity": "UR",
+		"cardObtain": [
+			"Lucidien \"Luke\" Kallister Level Up Reward"
+		]
 	},
 	{
 		"id": 16699,
@@ -10015,7 +10181,10 @@
 		"isLegend": false,
 		"requirement": "You have a LIGHT Attribute Normal Monster with 500 DEF in your Graveyard.",
 		"effect": "While this card is face-up in the Field Zone, face-up non-LIGHT Attribute monsters on the field lose 300 ATK, and face-up Level 9 LIGHT Attribute monsters on the field cannot be destroyed by Trap Card effects.",
-		"rarity": "NPC"
+		"rarity": "SR",
+		"cardObtain": [
+			"Yuo Goha Level Up Reward"
+		]
 	},
 	{
 		"id": 16898,
@@ -10232,7 +10401,8 @@
 		"cardObtain": [
 			"Fusion of Revolution (Mini Box)",
 			"Boost Red-Boot (Deck Build Box)",
-			"High Dragon of Solid Strikes (Deck Build Box)"
+			"High Dragon of Solid Strikes (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -10253,7 +10423,8 @@
 		"cardObtain": [
 			"Fusion of Revolution (Mini Box)",
 			"Boost Red-Boot (Deck Build Box)",
-			"High Dragon of Solid Strikes (Deck Build Box)"
+			"High Dragon of Solid Strikes (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -10268,7 +10439,8 @@
 		"cardObtain": [
 			"Fusion of Revolution (Mini Box)",
 			"Boost Red-Boot (Deck Build Box)",
-			"Crimson Volcalize (Deck Build Box)"
+			"Crimson Volcalize (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -10358,6 +10530,7 @@
 			"Immi Imimi Starter Deck",
 			"Saburamen Starter Deck",
 			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Yuga Ohdo Duel Reward",
 			"Gavin Sogetsu Duel Reward",
 			"Mimi Imimi Duel Reward",
@@ -10365,7 +10538,8 @@
 			"Yuo Goha Duel Reward",
 			"Maddox Sogetsu Duel Reward",
 			"Tiadosia \"Tiger\" Kallister Duel Reward",
-			"Yuro Goha Duel Reward"
+			"Yuro Goha Duel Reward",
+			"Celestia Noodlina Duel Reward"
 		]
 	},
 	{
@@ -10564,7 +10738,8 @@
 			"Eternal Genesis (Mini Box)",
 			"Quest of Transam (Structure Deck)",
 			"Destructor of Explosion (Mini Box)",
-			"Resonating Omega Effect (Deck Build Box)"
+			"Resonating Omega Effect (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -10750,6 +10925,7 @@
 			"Yuka Goha Starter Deck",
 			"Tiadosia \"Tiger\" Kallister Starter Deck",
 			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Gavin Sogetsu Duel Reward",
 			"Nail Saionji Duel Reward",
 			"Yuo Goha Duel Reward",
@@ -12075,6 +12251,7 @@
 			"Maddox Sogetsu Starter Deck",
 			"Yuro Goha Starter Deck",
 			"Saburamen Starter Deck",
+			"Celestia Noodlina Starter Deck",
 			"Nail Saionji Duel Reward",
 			"Yuhi Ohdo Duel Reward",
 			"Zuwijo Zwil Velgear Duel Reward",
@@ -12860,7 +13037,10 @@
 		"isLegend": false,
 		"requirement": "None",
 		"effect": "Add up to 2 cards (\"Feverous Spirit Stadium\" and/or \"Tag-Up-Magic Sacrifice Force\") from your Graveyard to your hand.",
-		"rarity": "NPC"
+		"rarity": "SR",
+		"cardObtain": [
+			"Yuka Goha Level Up Reward"
+		]
 	},
 	{
 		"id": 17331,
@@ -12873,7 +13053,8 @@
 		"rarity": "R",
 		"cardObtain": [
 			"Evolving Rising Heart (Super Mini Box)",
-			"Fullmetarion of the Radiant Wings (Deck Build Box)"
+			"Fullmetarion of the Radiant Wings (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -12887,7 +13068,8 @@
 		"rarity": "R",
 		"cardObtain": [
 			"Genesis Maximum (Mini Box)",
-			"Fullmetarion of the Radiant Wings (Deck Build Box)"
+			"Fullmetarion of the Radiant Wings (Deck Build Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -12948,7 +13130,8 @@
 			"Zuwijo Zwil Velgear Starter Deck",
 			"Yuka Goha Starter Deck",
 			"Yuro Goha Starter Deck",
-			"Asaka Mutsuba Starter Deck"
+			"Asaka Mutsuba Starter Deck",
+			"Celestia Noodlina Starter Deck"
 		]
 	},
 	{
@@ -16500,7 +16683,9 @@
 			"race": "PYRO"
 		},
 		"cardObtain": [
-			"Wave Duel Scramble"
+			"Wave Duel Scramble",
+			"Duel Capsule",
+			"Celestia Noodlina Duel Reward"
 		]
 	},
 	{
@@ -18638,6 +18823,23 @@
 		]
 	},
 	{
+		"id": 18594,
+		"name": "The Replica",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If the only monsters in your Graveyard are High Dragon and/or Dragon Type monsters, send 1 card from your hand to the Graveyard.",
+		"effect": "Draw 1 card. If you have \"The Copy\" or \"Fusion Flashback\" in your Graveyard, this turn, the name of this card also becomes \"The Dragias\".",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 3,
+			"atk": 1000,
+			"def": 0,
+			"attribute": "LIGHT",
+			"race": "DRAGON"
+		}
+	},
+	{
 		"id": 18595,
 		"name": "Mirroring Wyvern",
 		"cardType": "EFFECT",
@@ -18952,6 +19154,26 @@
 		"isLegend": false,
 		"requirement": "Equip this card to 1 face-up Dragon Type monster on your field.",
 		"effect": "The equipped monster gains ATK equal to [the number of face-up Dragon Type monsters on the field] x 200. If the equipped monster attacks a Level 7 or higher monster, it inflicts piercing battle damage.",
+		"rarity": "NPC"
+	},
+	{
+		"id": 18628,
+		"name": "The Copy",
+		"cardType": "SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If your opponent has a face-up Level 7 or higher monster on their field.",
+		"effect": "Special Summon 1 Normal Monster with the same name as a face-up monster on your field from your Graveyard face-up to your field.",
+		"rarity": "NPC"
+	},
+	{
+		"id": 18629,
+		"name": "Fusion Flashback",
+		"cardType": "SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have 2 or more face-up monsters with the same name on your field.",
+		"effect": "Add 1 \"Fusion\" from your Graveyard to your hand. If you have 2 or more Normal Monsters with the same name in your Graveyard, you can also add 1 of them to your hand.",
 		"rarity": "NPC"
 	},
 	{
@@ -21417,6 +21639,19 @@
 		]
 	},
 	{
+		"id": 19269,
+		"name": "The Three Cavalteers",
+		"cardType": "TRAP",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "When an opponent\u0027s Level 7 or higher monster declares an attack while you have 3 or more Level 7 or higher monsters in your Graveyard.",
+		"effect": "The attacking monster loses 1000 ATK until the end of this turn.",
+		"rarity": "SR",
+		"cardObtain": [
+			"Asana Mutsuba Level Up Reward"
+		]
+	},
+	{
 		"id": 19279,
 		"name": "Jointech Cobra",
 		"cardType": "EFFECT",
@@ -22196,6 +22431,25 @@
 		]
 	},
 	{
+		"id": 19543,
+		"name": "Lightning Volteagle",
+		"cardType": "EFFECT",
+		"cardStyle": "ORIGINAL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "If you have a face-up Level 7 LIGHT Attribute Winged Beast Type monster on your field, you can Special Summon this card from your hand face-up to your field.",
+		"requirement": "If you have \"Lightning Voltcondor\" face-up on your field, send the top card of your Deck to the Graveyard.",
+		"effect": "This card can attack twice this turn.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 7,
+			"atk": 2500,
+			"def": 1000,
+			"attribute": "LIGHT",
+			"race": "WINGED_BEAST"
+		}
+	},
+	{
 		"id": 19544,
 		"name": "Thunderbold of Resonant Thunder",
 		"cardType": "EFFECT",
@@ -22216,6 +22470,67 @@
 		]
 	},
 	{
+		"id": 19545,
+		"name": "Lightning Voltkite",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "If you have a face-up Level 7 LIGHT Attribute Winged Beast Type monster on your field, you can Special Summon this card from your hand face-up to your field.",
+		"requirement": "You have 10 or more cards in your Deck and you have \"Lightning Voltcondor\" face-up on your field.",
+		"effect": "Draw 1 card.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 7,
+			"atk": 2300,
+			"def": 1000,
+			"attribute": "LIGHT",
+			"race": "WINGED_BEAST"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 19546,
+		"name": "Flash Voltchick",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Send 1 LIGHT Attribute Winged Beast Type monster from your hand to the Graveyard.",
+		"effect": "Draw 1 card. Then, if you sent a Level 7 monster to the Graveyard to meet the requirement, you can send the top 3 cards of your Deck to the Graveyard.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1200,
+			"def": 1000,
+			"attribute": "LIGHT",
+			"race": "WINGED_BEAST"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 19547,
+		"name": "Spark Voltegg",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Shuffle 1 LIGHT Attribute monster from your Graveyard into the Deck.",
+		"effect": "This turn, this face-up card can be treated as 2 Tributes for the Tribute Summon of a LIGHT Attribute Winged Beast Type monster in Attack Position. Then, you can add 1 \"Lightning Voltcondor\" from your Graveyard to your hand.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 0,
+			"def": 0,
+			"attribute": "LIGHT",
+			"race": "WINGED_BEAST"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
 		"id": 19549,
 		"name": "Ultimate Flag Beast Boltricorn",
 		"cardType": "EFFECT",
@@ -22233,6 +22548,19 @@
 		},
 		"cardObtain": [
 			"Lifetime Mission Reward"
+		]
+	},
+	{
+		"id": 19555,
+		"name": "Lightning Voltcharge",
+		"cardType": "SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "You have a face-up Level 7 LIGHT Attribute Winged Beast Type monster on your field.",
+		"effect": "Draw 1 card. Then, if your opponent has a face-up LIGHT Attribute monster on their field, you can destroy 1 Spell/Trap Card on their field.",
+		"rarity": "SR",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -22274,6 +22602,40 @@
 		]
 	},
 	{
+		"id": 19559,
+		"name": "Twin Edge Fire Dragon",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If your opponent has a face-up Level 7 or higher monster on their field, send the top card of your Deck to the Graveyard.",
+		"effect": "1 face-up Dragon Type monster on your field gains 500 ATK until the end of this turn. Then, if it was \"Twin Edge Dragon\", it gains another 500 ATK until the end of this turn.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 3,
+			"atk": 1000,
+			"def": 0,
+			"attribute": "LIGHT",
+			"race": "DRAGON"
+		}
+	},
+	{
+		"id": 19560,
+		"name": "Draco the Fluffy",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "You have 10 or more cards in your Deck during the turn you Normal Summoned this card.",
+		"effect": "Special Summon 1 Level 1 monster with 1400 DEF from your Graveyard to your field in face-down Defense Position. Then, if it was a Normal Monster, draw 1 card.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 1,
+			"atk": 0,
+			"def": 1400,
+			"attribute": "WIND",
+			"race": "DRAGON"
+		}
+	},
+	{
 		"id": 19562,
 		"name": "7 Shift",
 		"cardType": "SPELL",
@@ -22299,6 +22661,29 @@
 		"cardObtain": [
 			"Evolving Rising Heart (Super Mini Box)"
 		]
+	},
+	{
+		"id": 19565,
+		"name": "The Block",
+		"cardType": "TRAP",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "When your opponent Normal or Special Summons a monster in face-up Attack Position while they have 2 or more monsters on their field.",
+		"effect": "Change up to 2 Level 8 or lower Attack Position monsters on your opponent\u0027s field to face-up Defense Position.",
+		"rarity": "UR",
+		"cardObtain": [
+			"The Lukeman Duel Reward"
+		]
+	},
+	{
+		"id": 19567,
+		"name": "Descending Dragon of Clear Water",
+		"cardType": "TRAP",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "When a monster on your field is destroyed by an opponent\u0027s card effect.",
+		"effect": "Special Summon 1 monster from your Graveyard face-up to your field. Then, if you have a High Dragon Type monster in your Graveyard, the monster Special Summoned by this effect gains 1000 ATK until the end of this turn.",
+		"rarity": "NPC"
 	},
 	{
 		"id": 19570,
@@ -22461,7 +22846,8 @@
 			"race": "SPELLCASTER"
 		},
 		"cardObtain": [
-			"Eternal Genesis (Mini Box)"
+			"Eternal Genesis (Mini Box)",
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -22538,6 +22924,28 @@
 		},
 		"cardObtain": [
 			"Selection BOX Vol.01"
+		]
+	},
+	{
+		"id": 19606,
+		"name": "Lightning Volteagle",
+		"cardType": "EFFECT",
+		"cardStyle": "OR_STYLE",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "If you have a face-up Level 7 LIGHT Attribute Winged Beast Type monster on your field, you can Special Summon this card from your hand face-up to your field.",
+		"requirement": "If you have \"Lightning Voltcondor\" face-up on your field, send the top card of your Deck to the Graveyard.",
+		"effect": "This card can attack twice this turn.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 7,
+			"atk": 2500,
+			"def": 1000,
+			"attribute": "LIGHT",
+			"race": "WINGED_BEAST"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -25730,6 +26138,23 @@
 		]
 	},
 	{
+		"id": 20876,
+		"name": "Legendary Kindling",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card.",
+		"effect": "Send the top 2 cards of your Deck to the Graveyard. Then, if you have a FIRE Attribute Pyro Type Legend Monster in your Graveyard, you can destroy up to 2 face-up monsters on your opponent\u0027s field.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 1,
+			"atk": 0,
+			"def": 0,
+			"attribute": "FIRE",
+			"race": "PYRO"
+		}
+	},
+	{
 		"id": 20878,
 		"name": "Star of Beginning",
 		"cardType": "SPELL",
@@ -25932,6 +26357,26 @@
 			"attribute": "DARK",
 			"race": "FAIRY"
 		}
+	},
+	{
+		"id": 20982,
+		"name": "Bolt Gryphon",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have 10 or more cards in your Deck, send 1 Thunder Type monster from your hand to the Graveyard.",
+		"effect": "Draw 1 card.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1200,
+			"def": 900,
+			"attribute": "WIND",
+			"race": "THUNDER"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
 	},
 	{
 		"id": 20987,
@@ -26150,6 +26595,45 @@
 		]
 	},
 	{
+		"id": 21114,
+		"name": "Priage of the Shooting Star",
+		"cardType": "EFFECT",
+		"cardStyle": "ORIGINAL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have not drawn a card during the Main Phase.",
+		"effect": "Add 1 \"Star Restart\" or \"Star of Beginning\" from your Graveyard to your hand. Then, draw 1 card.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 3,
+			"atk": 1000,
+			"def": 1000,
+			"attribute": "LIGHT",
+			"race": "PSYCHIC"
+		}
+	},
+	{
+		"id": 21135,
+		"name": "Priage of the Shooting Star",
+		"cardType": "EFFECT",
+		"cardStyle": "OR_STYLE",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have not drawn a card during the Main Phase.",
+		"effect": "Add 1 \"Star Restart\" or \"Star of Beginning\" from your Graveyard to your hand. Then, draw 1 card.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 3,
+			"atk": 1000,
+			"def": 1000,
+			"attribute": "LIGHT",
+			"race": "PSYCHIC"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
 		"id": 21137,
 		"name": "Red-Eyes Black Dragon",
 		"cardType": "NORMAL",
@@ -26244,6 +26728,27 @@
 			"attribute": "DARK",
 			"race": "GALAXY"
 		}
+	},
+	{
+		"id": 21301,
+		"name": "Priage of the Shimmering Shooting Star",
+		"cardType": "FUSION_EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "\"Priage of the Shooting Star\" + 1 Normal Monster",
+		"requirement": "Send the top card of your Deck to the Graveyard.",
+		"effect": "Make 1 face-up monster on your opponent\u0027s field lose 1700 ATK until the end of your opponent\u0027s next turn.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 5,
+			"atk": 1700,
+			"def": 2500,
+			"attribute": "LIGHT",
+			"race": "PSYCHIC"
+		},
+		"cardObtain": [
+			"Ranked Duels Reward Ticket"
+		]
 	},
 	{
 		"id": 21316,
@@ -26560,6 +27065,165 @@
 		]
 	},
 	{
+		"id": 21588,
+		"name": "Magician of Black Chaos",
+		"cardType": "RITUAL_EFFECT",
+		"cardStyle": "ORIGINAL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "This card\u0027s name becomes \"Dark Magician\" while in the Graveyard.",
+		"requirement": "None",
+		"effect": "None",
+		"rarity": "UR"
+	},
+	{
+		"id": 21589,
+		"name": "Ceremonial Sorcerer",
+		"cardType": "RITUAL_EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field.",
+		"effect": "Destroy 1 card on your opponent\u0027s field.",
+		"rarity": "SR",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21590,
+		"name": "Ceremonial Knight",
+		"cardType": "RITUAL_EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Send the top card of your Deck to the Graveyard.",
+		"effect": "This card gains 1000 ATK until the end of this turn. If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field, all face-up monsters on your field gain 500 ATK until the end of this turn.",
+		"rarity": "SR",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21591,
+		"name": "Chaos Winged Dragon",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During your Main Phase that you Normal or Special Summoned this card.",
+		"effect": "Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell \u0026 Trap Zone. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1400,
+			"def": 1200,
+			"attribute": "WIND",
+			"race": "DRAGON"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21592,
+		"name": "Beaver Warrior on the March",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card.",
+		"effect": "Send the top 2 cards of your Deck to the Graveyard. Then, you can Special Summon 1 monster with 1200 ATK and 1500 DEF or 1400 ATK and 1200 DEF from your Graveyard in face-up Defense Position to your field.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1200,
+			"def": 1500,
+			"attribute": "EARTH",
+			"race": "BEAST_WARRIOR"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21593,
+		"name": "Griffore the Beckoner of Light",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Reveal 1 Warrior or Spellcaster Type Ritual Monster with 2500 or higher DEF in your Extra Deck.",
+		"effect": "Set 1 Ritual Spell that mentions the name of the monster revealed to meet the requirement, from your Graveyard to your Spell \u0026 Trap Zone.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1200,
+			"def": 1500,
+			"attribute": "EARTH",
+			"race": "BEAST"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21595,
+		"name": "Seeker of the Shrine",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Shuffle 2 monsters from your Graveyard into the Deck.",
+		"effect": "Special Summon 1 Level 7 Ritual Monster with 2300 ATK and 2500 DEF from your Graveyard face-up to your field.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1100,
+			"def": 500,
+			"attribute": "DARK",
+			"race": "SPELLCASTER"
+		},
+		"cardObtain": [
+			"Ranked Duels Reward Ticket"
+		]
+	},
+	{
+		"id": 21597,
+		"name": "Black Magic Ritual",
+		"cardType": "RITUAL_SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "Ritual Summon \"Magician of Black Chaos\" by sending monsters whose total Levels equal 8 or more from your hand or field to the Graveyard (cannot use additional monsters as material).",
+		"rarity": "R",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21598,
+		"name": "Ceremonial Gate",
+		"cardType": "RITUAL_SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "Ritual Summon \"Ceremonial Sorcerer\" or \"Ceremonial Knight\" by sending 1 or more face-up monster(s) whose total Levels equal 7 or more from your field to the Graveyard (cannot use additional monsters as material).",
+		"rarity": "R",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21599,
+		"name": "Magician of Black Chaos",
+		"cardType": "RITUAL_EFFECT",
+		"cardStyle": "OR_STYLE",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "This card\u0027s name becomes \"Dark Magician\" while in the Graveyard.",
+		"requirement": "None",
+		"effect": "None",
+		"rarity": "UR",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
 		"id": 21605,
 		"name": "Master of the Sevens Road",
 		"cardType": "FUSION_EFFECT",
@@ -26640,6 +27304,124 @@
 		]
 	},
 	{
+		"id": 21662,
+		"name": "Plasmatic Model Sonic Horse",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Send this face-up card from your field to the Graveyard.",
+		"effect": "Add up to 1 each of \"Plasmatic Model Lenoir\" and \"Plasmatic Model Docking\" from your Graveyard to your hand. This turn, you can only attack with Thunder Type monsters.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1000,
+			"def": 800,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21663,
+		"name": "Plasmatic Model Smart Owl",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card, shuffle 2 Level 4 Thunder Type monsters with 800 DEF from your Graveyard into the Deck.",
+		"effect": "Change 1 face-up monster on your opponent\u0027s field to face-down Defense Position. Then, you can Set 1 \"Plasmatic Model Play\" from your Graveyard to your Spell \u0026 Trap Zone.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1000,
+			"def": 800,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21664,
+		"name": "Plasmatic Model Universe Glider",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card.",
+		"effect": "Send the top 2 cards of your Deck to the Graveyard. Then, you can Set 1 \"Plasmatic Model Play\" from your Graveyard to your Spell \u0026 Trap Zone.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1000,
+			"def": 800,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21665,
+		"name": "Plasmatic Model Lenoir",
+		"cardType": "EFFECT",
+		"cardStyle": "ORIGINAL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card, send 1 card from your hand to the Graveyard.",
+		"effect": "Increase this card\u0027s Level by 4 until the end of this turn. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1300,
+			"def": 800,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		}
+	},
+	{
+		"id": 21666,
+		"name": "Plasmatic Model Risteler",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Send 1 other monster from your field to the Graveyard.",
+		"effect": "Destroy 1 Spell/Trap Card on your opponent\u0027s field. This turn, you can only attack with Thunder Type monsters.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1300,
+			"def": 800,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21667,
+		"name": "Plasmatic Model Braun",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Shuffle 1 Thunder Type Ritual Monster with 1600 DEF from your Graveyard into the Extra Deck.",
+		"effect": "Destroy 1 face-up Level 8 or lower monster on your opponent\u0027s field. This turn, you can only attack with Thunder Type monsters.",
+		"rarity": "N",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1300,
+			"def": 800,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
 		"id": 21679,
 		"name": "Evil Dragon Knight of Darkness",
 		"cardType": "FUSION_EFFECT",
@@ -26679,6 +27461,117 @@
 		},
 		"cardObtain": [
 			"Asaka Mutsuba Duel Reward"
+		]
+	},
+	{
+		"id": 21690,
+		"name": "Plasmatic Model Rising Lenoir",
+		"cardType": "RITUAL_EFFECT",
+		"cardStyle": "ORIGINAL",
+		"effectType": "CONTINUOUS",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "During your turn, this card gains ATK equal to [this card\u0027s Level] x 200.",
+		"rarity": "UR"
+	},
+	{
+		"id": 21691,
+		"name": "Plasmatic Model Rising Risteler",
+		"cardType": "RITUAL_EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During your Main Phase that you Special Summoned this card, shuffle 2 monsters from your Graveyard into the Deck.",
+		"effect": "Destroy 1 face-down card on your opponent\u0027s field.",
+		"rarity": "R",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21692,
+		"name": "Plasmatic Model Rising Braun",
+		"cardType": "RITUAL_EFFECT",
+		"effectType": "CONTINUOUS",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "Face-down Spell/Trap Cards on your field cannot be destroyed by your opponent\u0027s card effects.",
+		"rarity": "R",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21700,
+		"name": "Plasmatic Model Maintenance",
+		"cardType": "EQUIP",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Equip this card to 1 face-up LIGHT Attribute Thunder Type monster on your field.",
+		"effect": "The equipped monster gains 500 ATK and its Level is increased by 4. If the equipped monster is a Ritual Monster, it inflicts piercing battle damage.",
+		"rarity": "R",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21701,
+		"name": "Plasmatic Model Docking",
+		"cardType": "RITUAL_SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "Ritual Summon \"Plasmatic Model Rising Lenoir\" by sending 1 or more face-up Thunder Type monsters whose total Levels equal 8 or more from your field to the Graveyard (cannot use additional monsters as material). This turn, you can only attack with Thunder Type monsters.",
+		"rarity": "R",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21702,
+		"name": "Plasmatic Model Play",
+		"cardType": "RITUAL_SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "Ritual Summon \"Plasmatic Model Rising Risteler\" or \"Plasmatic Model Rising Braun\" by sending 1 or more face-up Thunder Type monsters whose total Levels equal 8 or more from your field to the Graveyard (cannot use additional monsters as material). This turn, you can only attack with Thunder Type monsters.",
+		"rarity": "R",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21720,
+		"name": "Plasmatic Model Lenoir",
+		"cardType": "EFFECT",
+		"cardStyle": "OR_STYLE",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card, send 1 card from your hand to the Graveyard.",
+		"effect": "Increase this card\u0027s Level by 4 until the end of this turn. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1300,
+			"def": 800,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 21725,
+		"name": "Plasmatic Model Rising Lenoir",
+		"cardType": "RITUAL_EFFECT",
+		"cardStyle": "OR_STYLE",
+		"effectType": "CONTINUOUS",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "During your turn, this card gains ATK equal to [this card\u0027s Level] x 200.",
+		"rarity": "UR",
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -26922,6 +27815,152 @@
 		]
 	},
 	{
+		"id": 22407,
+		"name": "The Draco",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card, send 1 card from your hand to the Graveyard.",
+		"effect": "This turn, this card\u0027s name becomes \"The Dragon\". If you only have High Dragon and/or Dragon Type monsters in your Graveyard, you can also Fusion Summon a High Dragon Type monster with 2000 DEF by shuffling monsters from your hand and/or field as material into the owner\u0027s Deck.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 1,
+			"atk": 0,
+			"def": 1400,
+			"attribute": "FIRE",
+			"race": "DRAGON"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 22408,
+		"name": "Draco the Healer",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Change 2 High Dragon and/or Dragon Type Attack Position monsters on your field to face-up Defense Position.",
+		"effect": "Gain 200 LP. Then, you can change the battle position of up to 2 monsters on your opponent\u0027s field.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 1,
+			"atk": 0,
+			"def": 1400,
+			"attribute": "LIGHT",
+			"race": "DRAGON"
+		}
+	},
+	{
+		"id": 22409,
+		"name": "Draco the Wounded",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During your Main Phase that you Normal or Special Summoned this card.",
+		"effect": "Add 1 \"Draco the Rider\" or 1 \"Vengeful Dragon\u0027s Counterattack\" from your Graveyard to your hand. If you activate \"Vengeful Dragon\u0027s Counterattack\" during your opponent\u0027s next turn, you do not have to send a card from your hand to the Graveyard to meet the requirement.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 1,
+			"atk": 0,
+			"def": 1400,
+			"attribute": "DARK",
+			"race": "DRAGON"
+		}
+	},
+	{
+		"id": 22412,
+		"name": "Feptanix Dragon",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "During the turn you Normal Summoned this card, if you have another face-up High Dragon Type or Dragon Type monster on your field.",
+		"effect": "Add 1 \"Steel Strike Dragon Metagias\" or \"Illusion Strike Dragon Miragias\" from your Graveyard to your hand. Then, you can add 1 \"Fusion\" from your Graveyard to your hand.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 3,
+			"atk": 700,
+			"def": 700,
+			"attribute": "EARTH",
+			"race": "DRAGON"
+		},
+		"cardObtain": [
+			"The Lukeman Duel Reward"
+		]
+	},
+	{
+		"id": 22413,
+		"name": "Rare Dragorite",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Reveal 1 LIGHT Attribute High Dragon Type Fusion Monster in your Extra Deck, and declare 1 Monster Card that is mentioned on that monster as material.",
+		"effect": "This turn, this card\u0027s name becomes the monster\u0027s card name that was declared to meet the requirement. You can only attack with High Dragon and Dragon Type monsters this turn.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1000,
+			"def": 500,
+			"attribute": "LIGHT",
+			"race": "DRAGON"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
+		]
+	},
+	{
+		"id": 22414,
+		"name": "Black Dragon Knight",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "This card\u0027s name becomes \"Dragon Knight of Darkness\" while in the Graveyard.",
+		"requirement": "If you have a Level 5 Dragon Type monster in your Graveyard, pay 500 LP.",
+		"effect": "Destroy 1 Level 6 or lower face-up monster on your opponent\u0027s field. Then, you can Special Summon 1 Level 5 \"Dragon Knight of Darkness\" from your Graveyard face-up to your field.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1100,
+			"def": 600,
+			"attribute": "DARK",
+			"race": "DRAGON"
+		}
+	},
+	{
+		"id": 22415,
+		"name": "Draco the Rider",
+		"cardType": "EFFECT",
+		"effectType": "CONTINUOUS",
+		"isLegend": false,
+		"requirement": "None",
+		"effect": "This card gains ATK equal to the number of Dragon Type monsters with 0 ATK and 1400 DEF in your Graveyard] x 500. You take no battle damage from battles involving this card.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 7,
+			"atk": 0,
+			"def": 1400,
+			"attribute": "EARTH",
+			"race": "DRAGON"
+		}
+	},
+	{
+		"id": 22416,
+		"name": "Benevolent Dragon",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "Send 1 other card from your field to the Graveyard.",
+		"effect": "Return this card on your field to the owner\u0027s hand. Then, Special Summon 1 Level 7 Dragon Type monster from your Graveyard face-up to your field. You cannot activate the effect of \"Benevolent Dragon\" this turn.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 7,
+			"atk": 1800,
+			"def": 1800,
+			"attribute": "LIGHT",
+			"race": "DRAGON"
+		}
+	},
+	{
 		"id": 22424,
 		"name": "The Ultimate Flag",
 		"cardType": "EFFECT",
@@ -27023,6 +28062,60 @@
 		]
 	},
 	{
+		"id": 22439,
+		"name": "Wicked Fadrawl",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If your opponent has already drawn a card this turn, send 1 monster from your field to the Graveyard.",
+		"effect": "Take control of 1 face-up Level 8 or lower monster on your opponent\u0027s field, except a Maximum Monster.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 3,
+			"atk": 700,
+			"def": 100,
+			"attribute": "DARK",
+			"race": "DRAGON"
+		}
+	},
+	{
+		"id": 22444,
+		"name": "Draco the Tiny Duo",
+		"cardType": "FUSION_EFFECT",
+		"effectType": "CONTINUOUS",
+		"isLegend": false,
+		"inherentSummonCondition": "\"Draco the Tiny\" + 1 Level 1 Dragon Type monster with 0 ATK\r This card can be Contact Fusioned.",
+		"requirement": "None",
+		"effect": "This card gains ATK equal to [the number of monsters in your Graveyard] x 200. Face-up Level 7 to 9 Dragon Type monsters on your field cannot be destroyed by your opponent\u0027s card effects.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 5,
+			"atk": 0,
+			"def": 2400,
+			"attribute": "WIND",
+			"race": "DRAGON"
+		}
+	},
+	{
+		"id": 22445,
+		"name": "Hyperstrike Dragon Dragiastar IF",
+		"cardType": "FUSION_EFFECT",
+		"cardStyle": "ORIGINAL",
+		"effectType": "MULTICHOICE",
+		"isLegend": false,
+		"inherentSummonCondition": "\"Multistrike Dragon Dragias\" + 1 Level 1 Dragon Type monster with 0 ATK",
+		"requirement": "If the only monsters in your Graveyard are High Dragon and/or Dragon Type monsters, send the top card of your Deck to the Graveyard.",
+		"effect": "⬤ This card gains 2000 ATK until the end of this turn. ⬤ Destroy 1 card on your opponent\u0027s field.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 9,
+			"atk": 3000,
+			"def": 2000,
+			"attribute": "LIGHT",
+			"race": "HIGH_DRAGON"
+		}
+	},
+	{
 		"id": 22446,
 		"name": "Vic Viper Ripple Laser",
 		"cardType": "FUSION_EFFECT",
@@ -27060,6 +28153,26 @@
 			"attribute": "LIGHT",
 			"race": "MACHINE"
 		}
+	},
+	{
+		"id": 22452,
+		"name": "Dragon\u0027s Hail",
+		"cardType": "SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have 10 or more cards in your Deck, and all of the monsters in your Graveyard are High Dragon or Dragon Type monsters.",
+		"effect": "Shuffle 1 monster from your Graveyard into the Deck. Then, you can draw 1 card.",
+		"rarity": "NPC"
+	},
+	{
+		"id": 22453,
+		"name": "Rolling Rings",
+		"cardType": "SPELL",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have not drawn a card during the Main Phase, you can send 2 monsters (Dragon and/or Spellcaster Type monsters with 0 ATK and 1400 DEF) from your hand to the Graveyard.",
+		"effect": "Draw 3 cards.",
+		"rarity": "NPC"
 	},
 	{
 		"id": 22457,
@@ -27129,6 +28242,28 @@
 		},
 		"cardObtain": [
 			"The Distant Neo Space (Mini Box)"
+		]
+	},
+	{
+		"id": 22487,
+		"name": "Hyperstrike Dragon Dragiastar IF",
+		"cardType": "FUSION_EFFECT",
+		"cardStyle": "OR_STYLE",
+		"effectType": "MULTICHOICE",
+		"isLegend": false,
+		"inherentSummonCondition": "\"Multistrike Dragon Dragias\" + 1 Level 1 Dragon Type monster with 0 ATK",
+		"requirement": "If the only monsters in your Graveyard are High Dragon and/or Dragon Type monsters, send the top card of your Deck to the Graveyard.",
+		"effect": "⬤ This card gains 2000 ATK until the end of this turn. ⬤ Destroy 1 card on your opponent\u0027s field.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 9,
+			"atk": 3000,
+			"def": 2000,
+			"attribute": "LIGHT",
+			"race": "HIGH_DRAGON"
+		},
+		"cardObtain": [
+			"Chaos Ritual Summon (Mini Box)"
 		]
 	},
 	{
@@ -27306,6 +28441,27 @@
 		]
 	},
 	{
+		"id": 22865,
+		"name": "Beginning Cold the Swift Noodle Ninja",
+		"cardType": "FUSION_EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"inherentSummonCondition": "\"Straigh the Noodle Ninja\" + \"Flavor Inspector\"",
+		"requirement": "Shuffle 3 Pyro Type monsters from your Graveyard into the Deck.",
+		"effect": "This turn, this card can attack directly. Also, you can change 1 Attack Position monster on your opponent\u0027s field to face-down Defense Position.",
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 9,
+			"atk": 2900,
+			"def": 0,
+			"attribute": "FIRE",
+			"race": "PYRO"
+		},
+		"cardObtain": [
+			"Saburamen Level Up Reward"
+		]
+	},
+	{
 		"id": 22866,
 		"name": "Spice the Special Noodle Ninja Rich Broth",
 		"cardType": "FUSION_EFFECT",
@@ -27338,5 +28494,22 @@
 		"cardObtain": [
 			"Dark Meteor of Skybreaker (Mini Box)"
 		]
+	},
+	{
+		"id": 23089,
+		"name": "Draco the Fawning",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "If you have 2 or more cards in your hand, change this Attack Position card to face-up Defense Position.",
+		"effect": "Your opponent gains 100 LP. Then, show 1 random card in your hand. If it was a Dragon Type monster, you can also Special Summon that monster face-up to your field.",
+		"rarity": "NPC",
+		"monsterInfo": {
+			"level": 1,
+			"atk": 0,
+			"def": 1400,
+			"attribute": "DARK",
+			"race": "DRAGON"
+		}
 	}
 ]

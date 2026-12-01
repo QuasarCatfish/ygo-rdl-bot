@@ -193,6 +193,7 @@
 			713,
 			717,
 			902,
+			904,
 			906
 		],
 		"mentionedCards": [
@@ -213,6 +214,7 @@
 			709,
 			715,
 			719,
+			724,
 			901,
 			903,
 			905,
@@ -240,9 +242,11 @@
 			717,
 			715,
 			719,
+			724,
 			901,
 			902,
 			903,
+			904,
 			905,
 			906,
 			907
@@ -444,7 +448,9 @@
 		"isArchive": false,
 		"characters": [
 			701,
-			704
+			704,
+			724,
+			904
 		],
 		"mentionedCards": []
 	},
@@ -729,7 +735,9 @@
 			713,
 			717,
 			719,
+			724,
 			901,
+			904,
 			907
 		],
 		"mentionedCards": [
@@ -1335,50 +1343,7 @@
 		]
 	},
 	{
-		"id": 5001,
-		"name": "Hero Rush Rising",
-		"requirement": "Can be activated by sending 1 card from your field to the Graveyard, if all of the monsters with 1600 or more ATK in your constructed Deck are LIGHT Attribute Warrior Type monsters and all of the monsters in your constructed Extra Deck are Warrior Type monsters.",
-		"effect": "Make 1 face-up monster on the field lose 600 ATK/DEF until the end of this turn. Then, you can add 1 \"Fusion\" from your Deck or Graveyard to your hand.",
-		"effectType": "NORMAL",
-		"isArchive": true,
-		"mentionedCards": [
-			16934
-		]
-	},
-	{
-		"id": 5002,
-		"name": "Sevens Star Road",
-		"requirement": "Can be activated if all of the monsters with 1400 or more ATK in your constructed Deck are Spellcaster Type monsters and all of the monsters in your constructed Extra Deck are DARK Attribute monsters.",
-		"effect": "⬤ If you have \"Swordsman of Roadstar\" face-up on your field, either add 1 \"Fusion\" from your Deck or Graveyard to your hand, or 1 \"Sevens Road Magician\" from your Deck to your hand.\n⬤ Choose 1 face-up \"Sevens Road Witch\" on your field. This turn, that monster inflicts piercing battle damage.",
-		"effectType": "MULTICHOICE",
-		"isArchive": false,
-		"characters": [
-			701
-		],
-		"mentionedCards": [
-			16905,
-			16955,
-			15150,
-			15178
-		]
-	},
-	{
-		"id": 5003,
-		"name": "Dragiastar Nova",
-		"requirement": "Can be activated if all of the monsters in your constructed Deck are Dragon Type monsters and all of the monsters in your constructed Extra Deck are High Dragon Type monsters.",
-		"effect": "⬤ Make the ATK of 1 face-up Level 7 LIGHT Attribute monster on your field with 2600 or less ATK become 2700.\r ⬤ If the total ATK of the face-up Level 5 or higher monsters on your opponent\u0027s field is 1400/2800/4200 or more, add 1/2/3 \"The Dragon\" and/or \"Fusion\" from your Deck or Graveyard to your hand. (Each card once per Duel.)",
-		"effectType": "MULTICHOICE",
-		"isArchive": false,
-		"characters": [
-			702
-		],
-		"mentionedCards": [
-			16910,
-			16934
-		]
-	},
-	{
-		"id": 5004,
+		"id": 1606,
 		"name": "Rush On - Oblivion",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Galactica Oblivion\" and 1 \"Transam Linac\" to your Deck. (You can only have at most 3 copies of each card.)",
@@ -1393,7 +1358,7 @@
 		]
 	},
 	{
-		"id": 5005,
+		"id": 1607,
 		"name": "Galactica Order",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters with 1400 or more ATK in your constructed Deck are LIGHT Attribute Galaxy Type monsters.",
 		"effect": "Send 1 Level 7 Galaxy Type Normal Monster from your hand to the Graveyard. Then, add 1 \"Secret Order\" or \"Meteor Charge\" from your Deck to your hand. (\"Meteor Charge\" only once per Duel.)",
@@ -1408,7 +1373,7 @@
 		]
 	},
 	{
-		"id": 5006,
+		"id": 1608,
 		"name": "Universtorm Bringer",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are Galaxy Type monsters and all of the Level 5 or higher monsters in your constructed Deck are LIGHT Attribute monsters with 2500 ATK and 2000 or more DEF.",
 		"effect": "Send 1 card from your hand or field to the Graveyard and reveal 1 Level 7 or higher monster in your hand. Then, add 1 \"Universal Storm\" from your Deck or Graveyard to your hand.",
@@ -1422,7 +1387,7 @@
 		]
 	},
 	{
-		"id": 5007,
+		"id": 1609,
 		"name": "Oblivion Advance",
 		"requirement": "Can be activated during a turn you Normal Summoned \"Galactica Oblivion\".",
 		"effect": "Set 1 \"Meteor Charge\" or \"Galactica Force\" from your Deck or Graveyard in your Spell \u0026 Trap Zone. (Each card once per Duel.)",
@@ -1438,50 +1403,7 @@
 		]
 	},
 	{
-		"id": 5008,
-		"name": "Spearhead Draw",
-		"requirement": "Can be activated before your normal draw. (Once per Duel.)",
-		"effect": "One of the cards from your normal draw will be a random Level 4 Normal Monster.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			712,
-			713,
-			717,
-			715,
-			719,
-			901,
-			902,
-			903,
-			905,
-			906
-		],
-		"mentionedCards": []
-	},
-	{
-		"id": 5009,
-		"name": "Stop-Defense Draw",
-		"requirement": "Can be activated before your normal draw. (Once per Duel.)",
-		"effect": "Place 1 \"Stop Defense\" from your Deck or Graveyard on top of your Deck.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			712,
-			713,
-			715,
-			719,
-			901,
-			902,
-			903,
-			905,
-			906
-		],
-		"mentionedCards": [
-			16776
-		]
-	},
-	{
-		"id": 5010,
+		"id": 1610,
 		"name": "Rush On - Jointech",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Jointech Rex\" to your Deck. (You can only have at most 3 copies.)",
@@ -1495,7 +1417,7 @@
 		]
 	},
 	{
-		"id": 5011,
+		"id": 1611,
 		"name": "Cointech Breakthrough",
 		"requirement": "Can be activated during a turn you tossed a coin, if all of the monsters with 1400 or more ATK in your constructed Deck are EARTH Attribute Machine Type monsters.",
 		"effect": "Make 1 face-up EARTH Attribute Machine Type monster on your field gain 500 ATK until the end of this turn. If that monster was in face-up Defense Position, change it to face-up Attack Position and switch its original ATK and original DEF until the end of this turn.",
@@ -1507,7 +1429,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 5012,
+		"id": 1612,
 		"name": "Joints of Bravery",
 		"requirement": "Can be activated by revealing 1 Level 7 monster in your hand from turn 2 onward, if all of the monsters in your constructed Deck are EARTH Attribute Machine Type monsters.",
 		"effect": "Add 1 Level 2 or lower monster whose ATK is not 0 from your Deck to your hand (you can only add an Effect Monster once per Duel) and place 1 card from your hand on the top of the Deck. Then, you can make all face-up monsters with 1600 or more ATK on your opponent\u0027s field lose 300 ATK until the end of this turn.",
@@ -1519,7 +1441,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 5013,
+		"id": 1613,
 		"name": "Jointech Charge",
 		"requirement": "Can be activated during a turn you Normal Summoned \"Jointech Rex\".",
 		"effect": "Send 1 \"Carpendra\" and 1 \"Craftroll\" from outside of your Deck to the Graveyard.",
@@ -1535,21 +1457,7 @@
 		]
 	},
 	{
-		"id": 5014,
-		"name": "Simplex Update",
-		"requirement": "Twice per Duel.",
-		"effect": "Make the original ATK of 1 Level 5 or 6 Normal Monster with an original ATK between 1600 and 1800 on your field become 2600 until the end of this turn.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			902,
-			903,
-			905
-		],
-		"mentionedCards": []
-	},
-	{
-		"id": 5015,
+		"id": 1614,
 		"name": "Rush On - High-Tech Dragon",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Blue-Fang Burst Dragon\" to your Deck. (You can only have at most 3 copies.)",
@@ -1563,7 +1471,7 @@
 		]
 	},
 	{
-		"id": 5016,
+		"id": 1615,
 		"name": "Rapid Streaming",
 		"requirement": "Can be activated if all of the monsters with 1400 or more ATK in your constructed Deck are LIGHT or DARK Attribute Dragon Type monsters and the only monster in your constructed Deck with 2500 or more ATK is \"Blue-Fang Burst Dragon\".",
 		"effect": "Choose 1 face-up LIGHT Attribute Dragon Type monster with ATK between 1500 and 2500 on your field. This turn, that monster gains 300 ATK, but it cannot attack directly.",
@@ -1577,7 +1485,7 @@
 		]
 	},
 	{
-		"id": 5017,
+		"id": 1616,
 		"name": "Btirate Burst",
 		"requirement": "Can be activated if all of the monsters in your constructed Deck are Dragon Type monsters, the only monster in your constructed Deck with 2500 ATK is \"Blue-Fang Burst Dragon\", and you have a face-up Level 7 LIGHT or DARK Attribute monster with ATK between 2300 and 2500.",
 		"effect": "Change 1 monster on your opponent\u0027s field to face-up Defense Position. If that monster has 2500 or more DEF, it also loses 800 DEF until the end of this turn.",
@@ -1591,7 +1499,7 @@
 		]
 	},
 	{
-		"id": 5018,
+		"id": 1617,
 		"name": "Downgrade Infection",
 		"requirement": "Can be activated by placing 1 card from your hand on the bottom of your Deck during the turn you Normal Summoned \"Blue-Fang Burst Dragon\". (Once per Duel.)",
 		"effect": "All face-up monsters on the field with 2000 or more ATK lose 500 ATK until the end of this turn. This turn, you can only attack directly with \"Blue-Fang Burst Dragon\".",
@@ -1605,7 +1513,7 @@
 		]
 	},
 	{
-		"id": 5019,
+		"id": 1618,
 		"name": "Rush On - Metarion",
 		"requirement": "Activated at the beginning of the Duel if you have no cards in your Extra Deck.",
 		"effect": "Add 1 \"Imaginary Actor\", 1 \"Sword Dancer\", and 1 \"Fusion\" to your Deck and 1 \"Metarion Ashurastar\" to your Extra Deck. (You can only have at most 3 copies of each card.)",
@@ -1622,7 +1530,7 @@
 		]
 	},
 	{
-		"id": 5020,
+		"id": 1619,
 		"name": "Metarion Script",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are LIGHT Attribute monsters with 500 DEF.",
 		"effect": "⬤ Send 1 \"Imaginary Actor\" or \"Monster Reincarnation\" from your Deck to the Graveyard. (Each card once per Duel.)\n⬤ Send 1 card from your hand to the Graveyard, and add 1 \"Imaginary Arc Turbo\" from your Deck or Graveyard to your hand. This turn, your opponent takes no battle damage from battles involving your monsters with 4300 or more ATK.",
@@ -1638,7 +1546,7 @@
 		]
 	},
 	{
-		"id": 5021,
+		"id": 1620,
 		"name": "Shining Miracle",
 		"requirement": "Can be activated from turn 2 onward, if all of the Level 4 or higher monsters in your constructed Deck are LIGHT Attribute monsters with 500 DEF and/or LIGHT Attribute Fairy Type monsters with 2000 DEF.",
 		"effect": "Make the original ATK of 1 face-up Level 6 or 7 Fairy Type monster on your field become 2600. During the End Phase of this turn, you can send up to 1 \"Imaginary Actor\" and up to 1 \"Fusion\" from your Deck to your Graveyard. (Once per Duel.)",
@@ -1653,7 +1561,7 @@
 		]
 	},
 	{
-		"id": 5022,
+		"id": 1621,
 		"name": "Gyakutenno Force",
 		"requirement": "Can be activated during a turn you Normal Summoned a LIGHT Attribute Fairy Type monster with 2000 DEF.",
 		"effect": "Make 1 face-up monster on your opponent\u0027s field lose 500 ATK/DEF until the end of this turn. Then, if you have \"Gyakutenno Megami\" face-up on your field, you can shuffle 1 card from your hand into the Deck. (Once per Duel.) If you do, add 1 \"Daigyakutenno Megami\" from your Deck to your hand.",
@@ -1668,7 +1576,7 @@
 		]
 	},
 	{
-		"id": 5023,
+		"id": 1622,
 		"name": "Fusion Deal",
 		"requirement": "Once per Duel.",
 		"effect": "Set 1 \"Fusion\" from your hand to your Spell \u0026 Trap Zone and draw 1 card.",
@@ -1684,7 +1592,110 @@
 		]
 	},
 	{
-		"id": 5101,
+		"id": 1623,
+		"name": "Spearhead Draw",
+		"requirement": "Can be activated before your normal draw. (Once per Duel.)",
+		"effect": "One of the cards from your normal draw will be a random Level 4 Normal Monster.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			712,
+			713,
+			717,
+			715,
+			719,
+			724,
+			901,
+			902,
+			903,
+			904,
+			905,
+			906
+		],
+		"mentionedCards": []
+	},
+	{
+		"id": 1624,
+		"name": "Simplex Update",
+		"requirement": "Twice per Duel.",
+		"effect": "Make the original ATK of 1 Level 5 or 6 Normal Monster with an original ATK between 1600 and 1800 on your field become 2600 until the end of this turn.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			902,
+			903,
+			905
+		],
+		"mentionedCards": []
+	},
+	{
+		"id": 1625,
+		"name": "Stop-Defense Draw",
+		"requirement": "Can be activated before your normal draw. (Once per Duel.)",
+		"effect": "Place 1 \"Stop Defense\" from your Deck or Graveyard on top of your Deck.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			712,
+			713,
+			715,
+			719,
+			901,
+			902,
+			903,
+			904,
+			905,
+			906
+		],
+		"mentionedCards": [
+			16776
+		]
+	},
+	{
+		"id": 1626,
+		"name": "Hero Rush Rising",
+		"requirement": "Can be activated by sending 1 card from your field to the Graveyard, if all of the monsters with 1600 or more ATK in your constructed Deck are LIGHT Attribute Warrior Type monsters and all of the monsters in your constructed Extra Deck are Warrior Type monsters.",
+		"effect": "Make 1 face-up monster on the field lose 600 ATK/DEF until the end of this turn. Then, you can add 1 \"Fusion\" from your Deck or Graveyard to your hand.",
+		"effectType": "NORMAL",
+		"isArchive": true,
+		"mentionedCards": [
+			16934
+		]
+	},
+	{
+		"id": 1627,
+		"name": "Sevens Star Road",
+		"requirement": "Can be activated if all of the monsters with 1400 or more ATK in your constructed Deck are Spellcaster Type monsters and all of the monsters in your constructed Extra Deck are DARK Attribute monsters.",
+		"effect": "⬤ If you have \"Swordsman of Roadstar\" face-up on your field, either add 1 \"Fusion\" from your Deck or Graveyard to your hand, or 1 \"Sevens Road Magician\" from your Deck to your hand.\n⬤ Choose 1 face-up \"Sevens Road Witch\" on your field. This turn, that monster inflicts piercing battle damage.",
+		"effectType": "MULTICHOICE",
+		"isArchive": false,
+		"characters": [
+			701
+		],
+		"mentionedCards": [
+			16905,
+			16955,
+			15150,
+			15178
+		]
+	},
+	{
+		"id": 1628,
+		"name": "Dragiastar Nova",
+		"requirement": "Can be activated if all of the monsters in your constructed Deck are Dragon Type monsters and all of the monsters in your constructed Extra Deck are High Dragon Type monsters.",
+		"effect": "⬤ Make the ATK of 1 face-up Level 7 LIGHT Attribute monster on your field with 2600 or less ATK become 2700.\r ⬤ If the total ATK of the face-up Level 5 or higher monsters on your opponent\u0027s field is 1400/2800/4200 or more, add 1/2/3 \"The Dragon\" and/or \"Fusion\" from your Deck or Graveyard to your hand. (Each card once per Duel.)",
+		"effectType": "MULTICHOICE",
+		"isArchive": false,
+		"characters": [
+			702
+		],
+		"mentionedCards": [
+			16910,
+			16934
+		]
+	},
+	{
+		"id": 1651,
 		"name": "Celestial Guidance",
 		"requirement": "This Skill can be used if all of the monsters in your constructed Deck are LIGHT, DARK, EARTH, and/or WIND Attribute Warrior and/or Fairy Type monsters.",
 		"effect": "⬤ Make up to 2 face-up monsters on your field with 0 ATK gain ATK equal to [the respective monster\u0027s DEF + 100] until the end of your opponent\u0027s next turn. Then, you can Set 1 \"Fusion\" from your Deck or Graveyard to your Spell \u0026 Trap Zone.\n⬤ Make the original DEF of 1 face-up monster on your opponent\u0027s field become 800 until the end of this turn.",
@@ -1698,7 +1709,7 @@
 		]
 	},
 	{
-		"id": 5102,
+		"id": 1652,
 		"name": "Divine Guardian of Fire",
 		"requirement": "This Skill can be used if all of the monsters with 1400 or more ATK in your constructed Deck are Dragon and/or Psychic Type monsters.",
 		"effect": "Until the end of this turn, 1 face-up Level 7 FIRE Attribute monster with 2300 or less ATK on your field gains 900 ATK, but neither player can activate its effects.",
@@ -1711,7 +1722,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 5103,
+		"id": 1653,
 		"name": "Darkstar Sign",
 		"condition": "You can only Fusion Summon once per Duel.",
 		"requirement": "Twice per Duel.",
@@ -1728,7 +1739,7 @@
 		]
 	},
 	{
-		"id": 5104,
+		"id": 1654,
 		"name": "Lightstar Sign",
 		"condition": "You can only Fusion Summon once per Duel.",
 		"requirement": "Twice per Duel.",
@@ -1746,7 +1757,7 @@
 		]
 	},
 	{
-		"id": 5105,
+		"id": 1655,
 		"name": "Earthstar Sign",
 		"condition": "You can only Fusion Summon once per Duel.",
 		"requirement": "Twice per Duel.",
@@ -1763,7 +1774,7 @@
 		]
 	},
 	{
-		"id": 5106,
+		"id": 1656,
 		"name": "Firestar Sign",
 		"condition": "You can only Fusion Summon once per Duel.",
 		"requirement": "Twice per Duel.",
@@ -1781,7 +1792,62 @@
 		]
 	},
 	{
-		"id": 5201,
+		"id": 1660,
+		"name": "Rush On - Voidvelg",
+		"requirement": "Activated at the beginning of the Duel.",
+		"effect": "Add 1 \"Voidvelg Requiem\" and 1 \"Voidvelg Palerider\" to your Deck. (You can only have at most 3 copies of each card.)",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			904
+		],
+		"mentionedCards": [
+			17873,
+			17968
+		]
+	},
+	{
+		"id": 1661,
+		"name": "Void Destruction",
+		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are DARK Attribute Galaxy Type monsters.",
+		"effect": "Choose 1 Attack Position Normal Monster on your field. This turn, that monster inflicts piercing battle damage. Then, send the top 3 cards of your Deck to the Graveyard. If a monster(s) with 1600 or more ATK was sent to the Graveyard by this effect, you can also add 1 of those monsters to your hand.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			904
+		],
+		"mentionedCards": []
+	},
+	{
+		"id": 1662,
+		"name": "Requiem Draw",
+		"requirement": "Can be activated before your normal draw if your constructed Deck contains 5 or more Level 7 or higher monsters and you have no face-up Level 7 or higher monsters on your field. (Once per Duel.)",
+		"effect": "One of the cards from your normal draw will be a \"Voidvelg Requiem\" in your Deck.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			904
+		],
+		"mentionedCards": [
+			17873
+		]
+	},
+	{
+		"id": 1663,
+		"name": "Chaos Burst-Ray",
+		"requirement": "Can be activated during a turn you Normal Summoned \"Voidvelg Requiem\".",
+		"effect": "Choose 1 face-up monster on your opponent\u0027s field. This turn, that monster becomes LIGHT Attribute.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			904
+		],
+		"mentionedCards": [
+			17873
+		]
+	},
+	{
+		"id": 1665,
 		"name": "Dark Transmission",
 		"requirement": "None",
 		"effect": "Place 1 DARK Attribute Normal Monster from your Graveyard on the top of the Deck. You cannot activate this Skill during your next turn.",
@@ -1791,12 +1857,14 @@
 			701,
 			702,
 			704,
-			705
+			705,
+			724,
+			904
 		],
 		"mentionedCards": []
 	},
 	{
-		"id": 5202,
+		"id": 1666,
 		"name": "Dynamic Dream-Builder",
 		"requirement": "Can be activated from turn 2 onward on a turn that you Normal Summoned a Normal Monster, if all of the monsters in your constructed Deck are EARTH Attribute Wyrm Type monsters.",
 		"effect": "⬤ Add 1 \"Fusion\" from your Deck or Graveyard to your hand.\n⬤ Send 1 card from your hand to the Graveyard, then add 1 \"Constructor Wyrm Buildragon\" or \"Peaks of Blisstopia\" from your Deck or Graveyard to your hand. (\"Constructor Wyrm Buildragon\" only once per Duel.)",
@@ -1812,7 +1880,7 @@
 		]
 	},
 	{
-		"id": 5203,
+		"id": 1667,
 		"name": "Amnesia Rush",
 		"condition": "You can only Special Summon monster(s) whose original Level is 7 once per Duel.",
 		"requirement": "Can be activated if your constructed Deck contains no Level 7 or higher Effect Monsters and all of the monsters are LIGHT Attribute Galaxy Type monsters.",
@@ -1825,7 +1893,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 5204,
+		"id": 1668,
 		"name": "INFINITE:D LIVE!",
 		"requirement": "Can be activated from turn 2 onward if all of the monsters in your constructed Deck are Psychic Type monsters.",
 		"effect": "⬤ Send 1 LIGHT or DARK Attribute monster with 100/400/1500/2200 ATK from your Deck to your Graveyard.\r ⬤ Shuffle 1 card from your hand into the Deck, then add 1 \"Psypickupper\", \"Ice Pop Bear\", or \"Fusion\" from your Deck or Graveyard to your hand. (Each card once per Duel.)",
@@ -1841,7 +1909,7 @@
 		]
 	},
 	{
-		"id": 5205,
+		"id": 1671,
 		"name": "Earth Transmission",
 		"requirement": "None",
 		"effect": "Place 1 EARTH Attribute Normal Monster from your Graveyard on the top of the Deck. You cannot activate this Skill during your next turn.",
@@ -1857,62 +1925,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 5206,
-		"name": "Rush On - Voidvelg",
-		"requirement": "Activated at the beginning of the Duel.",
-		"effect": "Add 1 \"Voidvelg Requiem\" and 1 \"Voidvelg Palerider\" to your Deck. (You can only have at most 3 copies of each card.)",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			904
-		],
-		"mentionedCards": [
-			17873,
-			17968
-		]
-	},
-	{
-		"id": 5207,
-		"name": "Void Destruction",
-		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are DARK Attribute Galaxy Type monsters.",
-		"effect": "Choose 1 Attack Position Normal Monster on your field. This turn, that monster inflicts piercing battle damage. Then, send the top 3 cards of your Deck to the Graveyard. If a monster(s) with 1600 or more ATK was sent to the Graveyard by this effect, you can also add 1 of those monsters to your hand.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			904
-		],
-		"mentionedCards": []
-	},
-	{
-		"id": 5208,
-		"name": "Requiem Draw",
-		"requirement": "Can be activated before your normal draw if your constructed Deck contains 5 or more Level 7 or higher monsters and you have no face-up Level 7 or higher monsters on your field. (Once per Duel.)",
-		"effect": "One of the cards from your normal draw will be a \"Voidvelg Requiem\" in your Deck.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			904
-		],
-		"mentionedCards": [
-			17873
-		]
-	},
-	{
-		"id": 5209,
-		"name": "Chaos Burst-Ray",
-		"requirement": "Can be activated during a turn you Normal Summoned \"Voidvelg Requiem\".",
-		"effect": "Choose 1 face-up monster on your opponent\u0027s field. This turn, that monster becomes LIGHT Attribute.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			904
-		],
-		"mentionedCards": [
-			17873
-		]
-	},
-	{
-		"id": 5301,
+		"id": 1693,
 		"name": "Mystical Script",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are LIGHT Attribute monsters with 500 DEF and/or Fairy Type monsters with 2000 DEF.",
 		"effect": "⬤ Send 1 \"Imaginary Actor\" from your Deck to the Graveyard. (Once per Duel.)\n⬤ 1 face-up monster on your field that was Tribute Summoned this turn gains 900 ATK until the end of this turn.",
@@ -1926,7 +1939,7 @@
 		]
 	},
 	{
-		"id": 5302,
+		"id": 1694,
 		"name": "RB Drive",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are Dragon Type monsters and \"Blue-Fang Burst Dragon\" and \"Red-Boot Boost Dragon\" are the only Level 5 or higher Effect Monsters in your constructed Deck.",
 		"effect": "⬤ Take 2 cards (\"Red-Boot Boost Dragon\" and/or Level 4 or lower LIGHT Attribute monsters) from your Deck and add 1 of them to your hand and send the other to the Graveyard. (This effect can be used once going first and twice going second.)\n⬤ 1 face-up monster on your opponent\u0027s field loses 400 ATK until the end of this turn.",
@@ -1941,7 +1954,7 @@
 		]
 	},
 	{
-		"id": 5401,
+		"id": 1720,
 		"name": "Rush On - Chemicalized",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Chemicalized Salamander\" to your Deck. (You can only have at most 3 copies.)",
@@ -1955,7 +1968,7 @@
 		]
 	},
 	{
-		"id": 5402,
+		"id": 1721,
 		"name": "Fatal Roar",
 		"requirement": "Can be activated from turn 2 onward during a turn that you Normal or Special Summoned a Normal Monster face-up, if all of the monsters in your constructed Deck are Pyro Type and all of the Effect Monsters have 100 or more DEF.",
 		"effect": "Send the top 3 cards of your Deck to the Graveyard. If you do not have a face-up Level 7 or higher Effect Monster on your field, you can also add 1 Level 7 or lower monster with 1500 or more DEF from your Graveyard to your hand.",
@@ -1967,7 +1980,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 5403,
+		"id": 1722,
 		"name": "Red Protection",
 		"requirement": "Can be activated by sending 1 card from your field to the Graveyard, if all of the monsters in your constructed Deck are FIRE Attribute Pyro Type monsters and you have a \"Red Riser\" or a Level 7 Effect Monster with 1500 or more DEF face-up on your field.",
 		"effect": "Add 1 \"Chemicalizer Red\", \"Scale of Flames\", or \"Fiery Blaze\" from your Deck or Graveyard to your hand. (\"Scale of Flames\" and \"Fiery Blaze\" only once per Duel each.)",
@@ -1984,7 +1997,7 @@
 		]
 	},
 	{
-		"id": 5404,
+		"id": 1723,
 		"name": "Chemicalized Blast",
 		"requirement": "Can be activated during a turn you Normal Summoned \"Chemicalized Salamander\".",
 		"effect": "Send 1 \"Dr. Red Robe\" and 1 \"Flame Seeker\" from outside of your Deck to the Graveyard.",
@@ -2000,7 +2013,7 @@
 		]
 	},
 	{
-		"id": 5405,
+		"id": 1724,
 		"name": "Elemental Double Extraction",
 		"requirement": "Once per Duel.",
 		"effect": "Send 2 random EARTH/WATER/FIRE/WIND Attribute Normal Monsters from your Deck to the Graveyard.",
@@ -2020,7 +2033,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 5406,
+		"id": 1725,
 		"name": "Galactica Rising",
 		"requirement": "Can be activated during a turn that you Normal Summoned a Level 4 monster, if your constructed Deck contains at most 1 Equip Spell Card and all of the monsters are LIGHT Attribute Galaxy Type monsters.",
 		"effect": "Send either 1 Normal Monster or 1 \"Galacterial Ore\" or \"Galactica Xiphos\" from your Deck to the Graveyard. If you have Normal Summoned a monster with 1500 or 2500 DEF this turn, add it to your hand instead, and monsters with 1500 DEF inflict piercing battle damage this turn.",
@@ -2035,7 +2048,7 @@
 		]
 	},
 	{
-		"id": 5407,
+		"id": 1726,
 		"name": "Jointech Press-Rush",
 		"requirement": "Can be activated from turn 2 onward during a turn that you Normal Summoned a Level 7 monster or a \"Jointech Raptor\", if all of the monsters in your constructed Deck are Machine Type monsters and all of the Level 5 or higher monsters are EARTH Attribute monsters with 2500 or 2300 ATK.",
 		"effect": "Add 1 \"Jointech Rush Horn\" from your Deck or Graveyard to your hand. Then, you can make 1 face-up \"Jointech Raptor\" on your field gain 500 ATK until the end of your opponent\u0027s next turn.",
@@ -2050,7 +2063,7 @@
 		]
 	},
 	{
-		"id": 5408,
+		"id": 1727,
 		"name": "Territory of the Sea Serpent King",
 		"requirement": "Can be activated if all of the monsters in your constructed Deck are WATER Attribute monsters and all of the monsters (except Level 2–4 monsters) are Sea Serpent Type monsters.",
 		"effect": "Make the original ATK of 1 face-up Level 7 or higher monster on your field become 2900 until the end of this turn. If there is no card in your Field Zone, you can also Set 1 \"Umi\" from your Deck or Graveyard to your Field Zone. (Once per Duel.)",
@@ -2061,7 +2074,7 @@
 		]
 	},
 	{
-		"id": 5409,
+		"id": 1728,
 		"name": "Chivalrous Celerity",
 		"requirement": "Can be activated from turn 2 onward if all of the monsters with 1600 or more ATK in your constructed Deck and Extra Deck are monsters with 2300/2600 ATK and 2100 DEF and/or Level 5 or lower Dragon Type Normal Monsters.",
 		"effect": "Send 1 Level 5 or 7 Normal Monster from your Deck to your Graveyard and make 1 face-up Level 5 or 7 monster on your field gain 300 ATK until the end of this turn. Then, you can add 1 Normal Monster and 1 \"Polymerization\" from your Graveyard to your hand. (Once per Duel.)",
@@ -2072,7 +2085,7 @@
 		]
 	},
 	{
-		"id": 5501,
+		"id": 1747,
 		"name": "Tyrfing the Destroyer",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are DARK Attribute Galaxy Type monsters and you have a face-up Normal Monster on your field.",
 		"effect": "Send the top 3 cards of your Deck to the Graveyard. If a monster(s) with 1600 or more ATK was sent to the Graveyard by this effect, you can also add 1 of those monsters to your hand. Then, you can add 1 \"Voidvelg Tyrfing\" from your Deck or Graveyard to your hand. (Once per Duel.)",
@@ -2086,7 +2099,7 @@
 		]
 	},
 	{
-		"id": 5502,
+		"id": 1748,
 		"name": "Hydrostar Sign",
 		"condition": "You can only Fusion Summon once per Duel.",
 		"requirement": "Twice per Duel.",
@@ -2101,7 +2114,7 @@
 		]
 	},
 	{
-		"id": 5601,
+		"id": 1759,
 		"name": "Master Accel Road",
 		"requirement": "Can be activated by revealing 1 \"Sevens Road Magician\", \"Sevens Road Witch\", or \"Swordsman of Roadstar\" in your hand from turn 2 onward, if all of the Effect Monsters in your constructed Deck are Spellcaster Type monsters.",
 		"effect": "Add up to 2 \"Sevens Road Magician\", \"Sevens Road Witch\", \"Swordsman of Roadstar\", and/or \"Fusion\" from your Deck or Graveyard to your hand. If you added 2 cards to your hand by this effect, also send 1 card from your hand or field to the Graveyard.",
@@ -2118,22 +2131,7 @@
 		]
 	},
 	{
-		"id": 5602,
-		"name": "Demolisher\u0027s Resonance",
-		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are Dragon Type monsters and it contains 4 or more Level 7 EARTH Attribute monsters.",
-		"effect": "1 face-up monster on the field loses 400 ATK/DEF until the end of this turn. Then, you can send 1 \"Dragonic Slayer\" from your hand or Deck to the Graveyard. (Once per Duel.) If you sent it to the Graveyard, also add 1 \"Dragonic Scout\" from outside your Deck to your hand.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			702
-		],
-		"mentionedCards": [
-			15190,
-			19558
-		]
-	},
-	{
-		"id": 5603,
+		"id": 1760,
 		"name": "Galactica Fusion Draw",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are Galaxy Type monsters.",
 		"effect": "Send up to 2 Level 7 LIGHT Attribute monsters and/or \"Fusion\" from your hand to the Graveyard, then draw the same number of cards. If you sent \"Galactica Oblivion\" to the Graveyard by this effect, you can also add 1 \"Extra Plorer\", \"Secret Order\", or \"Fusion\" from outside your Deck to your hand. (Once per Duel.)",
@@ -2150,7 +2148,7 @@
 		]
 	},
 	{
-		"id": 5604,
+		"id": 1761,
 		"name": "Voidvelg Fusion Draw",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are Galaxy Type monsters.",
 		"effect": "Send up to 2 cards (Level 8 DARK Attribute monsters, \"Dark Hole Device\", and/or \"Fusion\") from your hand to the Graveyard, then draw the same number of cards. If you sent \"Voidvelg Requiem\" to the Graveyard by this effect, you can also send the top 3 cards of your Deck to the Graveyard. (Once per Duel.)",
@@ -2166,7 +2164,22 @@
 		]
 	},
 	{
-		"id": 5701,
+		"id": 1762,
+		"name": "Demolisher\u0027s Resonance",
+		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are Dragon Type monsters and it contains 4 or more Level 7 EARTH Attribute monsters.",
+		"effect": "1 face-up monster on the field loses 400 ATK/DEF until the end of this turn. Then, you can send 1 \"Dragonic Slayer\" from your hand or Deck to the Graveyard. (Once per Duel.) If you sent it to the Graveyard, also add 1 \"Dragonic Scout\" from outside your Deck to your hand.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			702
+		],
+		"mentionedCards": [
+			15190,
+			19558
+		]
+	},
+	{
+		"id": 1780,
 		"name": "Experimental Roar",
 		"requirement": "Can be activated from turn 2 onward during a turn that you Normal Summoned a Normal monster, if all of the monsters in your constructed Deck are Pyro Type monsters.",
 		"effect": "Send the top 3 cards of your Deck to the Graveyard. Then, you can add 1 Level 7 or lower Effect Monster with 1500 or more DEF from your Graveyard to your hand. If you added a Level 7 monster with 1600 or less DEF to your hand, also add 1 \"Red Riser\" from outside of your Deck to your hand and send 1 \"Chemicalizer Red\" from outside of your Deck to your Graveyard.",
@@ -2181,7 +2194,81 @@
 		]
 	},
 	{
-		"id": 5801,
+		"id": 1783,
+		"name": "Rush On - Home Run Hitter",
+		"requirement": "Activated at the beginning of the Duel.",
+		"effect": "Add 1 \"Player #39: Home Run Hitter\" to your Deck. (You can only have at most 3 copies.)",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			715
+		],
+		"mentionedCards": [
+			16993
+		]
+	},
+	{
+		"id": 1784,
+		"name": "Baseball Rush Duel",
+		"requirement": "Can be activated by revealing 1 monster with 2000 DEF or 1 \"Feverous Spirit Stadium\" in your hand from turn 2 onward, if all of the monsters in your constructed Deck are FIRE Attribute Warrior Type monsters and/or FIRE Attribute Dragon Type monsters.",
+		"effect": "Add up to 2 cards (Normal Monsters and/or \"Player #39: Home Run Hitter\" and/or \"Feverous Spirit Stadium\") from your Deck to your hand, and send up to 2 cards from your hand to the Graveyard. If you sent 2 cards to the Graveyard, this turn, your Level 4 Normal Monsters inflict piercing battle damage.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			715
+		],
+		"mentionedCards": [
+			17013,
+			16993
+		]
+	},
+	{
+		"id": 1785,
+		"name": "Send in the Pinch-Hitter!",
+		"requirement": "Reveal 1 FIRE Attribute or EARTH Attribute monster in your hand, then shuffle 1 monster from your hand into the Deck. (Twice per Duel.)",
+		"effect": "Add 1 FIRE Attribute Warrior Type Normal Monster with 400 DEF or 1 \"Pinch Hopper\" from your Deck to your hand.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			715
+		],
+		"mentionedCards": [
+			21109
+		]
+	},
+	{
+		"id": 1786,
+		"name": "Swing for the Fences!",
+		"requirement": "Send 2 face-up Level 4 FIRE Attribute Warroir Type monsters from your field to the Graveyard.",
+		"effect": "Play 1 \"Player #39: Home Run Hitter\" from your Deck or Graveyard in face-down Defense Position. (Its battle position can be changed.) You cannot activate this Skill during your next turn.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			715
+		],
+		"mentionedCards": [
+			16993
+		]
+	},
+	{
+		"id": 1787,
+		"name": "Destiny Draw: Returning Alive",
+		"requirement": "Can be activated before your normal draw from turn 2 onward, if your constructed Deck does not contain more than 1 Warrior Type monster with 2500 DEF. (Once per Duel if going first, twice per Duel if going second.)",
+		"effect": "Place 1 \"The Warrior Returning Alive\" from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			701,
+			703,
+			717,
+			715
+		],
+		"mentionedCards": [
+			16932
+		]
+	},
+	{
+		"id": 1788,
 		"name": "Supersonic Fusion Enhancement",
 		"requirement": "Reveal 1 \"Blue-Fang Burst Dragon\" or \"Red-Boot Boost Dragon\" in your hand from turn 2 onward, if all of the monsters in your constructed Deck are Dragon Type monsters and all of the Level 7 or higher monsters are \"Blue-Fang Burst Dragon\" and/or \"Red-Boot Boost Dragon\".",
 		"effect": "Add 1 \"Booster Wyvern\" from your Deck or Graveyard to your hand. Then, you can send 1 card from your hand to the Graveyard. If you do, also add 1 \"Dragons Burst Fusion\", \"Dragons Boost Fusion\", or \"Striping Wyvern\" from your Deck to your hand. (Each card once per Duel.)",
@@ -2200,7 +2287,7 @@
 		]
 	},
 	{
-		"id": 5802,
+		"id": 1789,
 		"name": "Jointech Stampede",
 		"requirement": "Can be activated by revealing 1 Level 7 monster in your hand from turn 2 onward, if all of the monsters in your constructed Deck are EARTH Attribute Machine Type monsters.",
 		"effect": "Send the top 3 cards of your Deck to the Graveyard. Then, you can add 1 monster from your Graveyard to your hand. (Twice per Duel.) This turn, you can Normal Summon \"Jointech Rex\" and \"Jointech Stegosilos\" with 1 less Tribute.",
@@ -2215,81 +2302,7 @@
 		]
 	},
 	{
-		"id": 5803,
-		"name": "Rush On - Home Run Hitter",
-		"requirement": "Activated at the beginning of the Duel.",
-		"effect": "Add 1 \"Player #39: Home Run Hitter\" to your Deck. (You can only have at most 3 copies.)",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			715
-		],
-		"mentionedCards": [
-			16993
-		]
-	},
-	{
-		"id": 5804,
-		"name": "Destiny Draw: Returning Alive",
-		"requirement": "Can be activated before your normal draw from turn 2 onward, if your constructed Deck does not contain more than 1 Warrior Type monster with 2500 DEF. (Once per Duel if going first, twice per Duel if going second.)",
-		"effect": "Place 1 \"The Warrior Returning Alive\" from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			701,
-			703,
-			717,
-			715
-		],
-		"mentionedCards": [
-			16932
-		]
-	},
-	{
-		"id": 5805,
-		"name": "Baseball Rush Duel",
-		"requirement": "Can be activated by revealing 1 monster with 2000 DEF or 1 \"Feverous Spirit Stadium\" in your hand from turn 2 onward, if all of the monsters in your constructed Deck are FIRE Attribute Warrior Type monsters and/or FIRE Attribute Dragon Type monsters.",
-		"effect": "Add up to 2 cards (Normal Monsters and/or \"Player #39: Home Run Hitter\" and/or \"Feverous Spirit Stadium\") from your Deck to your hand, and send up to 2 cards from your hand to the Graveyard. If you sent 2 cards to the Graveyard, this turn, your Level 4 Normal Monsters inflict piercing battle damage.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			715
-		],
-		"mentionedCards": [
-			17013,
-			16993
-		]
-	},
-	{
-		"id": 5806,
-		"name": "Send in the Pinch-Hitter!",
-		"requirement": "Reveal 1 FIRE Attribute or EARTH Attribute monster in your hand, then shuffle 1 monster from your hand into the Deck. (Twice per Duel.)",
-		"effect": "Add 1 FIRE Attribute Warrior Type Normal Monster with 400 DEF or 1 \"Pinch Hopper\" from your Deck to your hand.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			715
-		],
-		"mentionedCards": [
-			21109
-		]
-	},
-	{
-		"id": 5807,
-		"name": "Swing for the Fences!",
-		"requirement": "Send 2 face-up Level 4 FIRE Attribute Warroir Type monsters from your field to the Graveyard.",
-		"effect": "Play 1 \"Player #39: Home Run Hitter\" from your Deck or Graveyard in face-down Defense Position. (Its battle position can be changed.) You cannot activate this Skill during your next turn.",
-		"effectType": "NORMAL",
-		"isArchive": false,
-		"characters": [
-			715
-		],
-		"mentionedCards": [
-			16993
-		]
-	},
-	{
-		"id": 5901,
+		"id": 1807,
 		"name": "Rush On - Ensembullfighter",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Ensembullfighter the Music Fiend\" to your Deck. (You can only have at most 3 copies.)",
@@ -2303,7 +2316,7 @@
 		]
 	},
 	{
-		"id": 5902,
+		"id": 1808,
 		"name": "Music Princess\u0027s Breath",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 Warrior Type monster with 2000 or more DEF in your hand, if all of the monsters in your constructed Deck are WIND Attribute Warrior Type or WIND Attribute Beast Type monsters.",
 		"effect": "Add 1 \"Boton the Music Princess\" or \"Fusion\" from your Deck or Graveyard to your hand. This turn, you can Normal Summon/Set Warrior Type monsters with 2000 or more DEF with 1 less Tribute.",
@@ -2318,7 +2331,7 @@
 		]
 	},
 	{
-		"id": 5903,
+		"id": 1809,
 		"name": "Tiger Recital",
 		"requirement": "Can be activated from turn 2 onwards by shuffling 1 card from your hand into the Deck during a turn that you Normal Summoned \"Trumpetiger the Music Fiend\".",
 		"effect": "Add 1 \"Ensembullfighter the Music Fiend\" or \"Digisoon the Music Fiend\" from your Deck or Graveyard to your hand.",
@@ -2334,7 +2347,7 @@
 		]
 	},
 	{
-		"id": 5904,
+		"id": 1810,
 		"name": "Music Fiend Pierce",
 		"requirement": "Can be activated from turn 2 onward.",
 		"effect": "Choose 1 face-up \"Ensembullfighter the Music Fiend\" or \"Digisoon the Music Fiend\" on your field that was Normal or Special Summoned this turn. This turn, that monster will inflict piercing battle damage. Then, you can add 1 \"Music Princess\u0027s Whirling Wind\" from outside your Deck to your hand. (Once per Duel if going first, twice per Duel if going second.)",
@@ -2350,7 +2363,7 @@
 		]
 	},
 	{
-		"id": 5905,
+		"id": 1811,
 		"name": "Avaricious Destiny Draw",
 		"requirement": "Can be activated from turn 2 onward before your normal draw. (Once per Duel if going first, twice per Duel if going second.)",
 		"effect": "Place 1 \"Pot of Avarice\" from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
@@ -2368,7 +2381,7 @@
 		]
 	},
 	{
-		"id": 5906,
+		"id": 1813,
 		"name": "Vi-FRND LIVE!",
 		"requirement": "Can be activated from turn 2 onward if all of the monsters in your constructed Deck are Psychic Type monsters and all of the Level 5 or higher monsters in your constructed Deck have 0 DEF.",
 		"effect": "Send 1 DARK Attribute monster with 2400 or less ATK from your Deck to your Graveyard. If you are going second, you can add that monster to your hand instead (once per Duel). This turn, you can Normal Summon/Set DARK Attribute monsters with 1 less Tribute.",
@@ -2380,35 +2393,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 6001,
-		"name": "Giastar F Charge",
-		"requirement": "Can be activated if all the monsters in your constructed Deck are Dragon Type monsters and it contains 4 or more DARK Attribute monsters with 2500 ATK.",
-		"effect": "⬤ Make the original ATK of 1 face-up Level 7 DARK Attribute monster with 2500 ATK on your field become 2800 ATK until the end of this turn.\r ⬤ If the total ATK of the face-up Level 5 or higher monsters on your opponent\u0027s field is 1400/2800/4200 or more, add 1/2/3 \"The Dragon\", \"Twin Edge Phantom Dragon\", and/or \"Fusion\" from your Deck or Graveyard to your hand. (\"Twin Edge Phantom Dragon\" only once per Duel.)",
-		"effectType": "MULTICHOICE",
-		"isArchive": false,
-		"characters": [
-			702
-		],
-		"mentionedCards": [
-			16910,
-			20327,
-			16934
-		]
-	},
-	{
-		"id": 6002,
-		"name": "Handy Lady Mission",
-		"requirement": "Can be activated from turn 2 onward by sending \"Handy Lady\" from your hand or 1 face-up \"Handy Lady\" from your field to the Graveyard.",
-		"effect": "Add 1 \"Secret Order\" from your Deck or Graveyard to your hand.",
-		"effectType": "NORMAL",
-		"isArchive": true,
-		"mentionedCards": [
-			16670,
-			17212
-		]
-	},
-	{
-		"id": 6003,
+		"id": 1820,
 		"name": "Grand Slam Smasher",
 		"requirement": "Can be activated during a turn you Normal or Special Summoned a FIRE Attribute Warrior or Dragon Type Effect Monster with 2000 DEF.",
 		"effect": "Send 1 \"Gagaga Outfielder\", 1 \"Achacha Catcher\", and 1 \"Zubaba Batter\" from outside of your Deck to the Graveyard.",
@@ -2424,7 +2409,35 @@
 		]
 	},
 	{
-		"id": 6101,
+		"id": 1821,
+		"name": "Giastar F Charge",
+		"requirement": "Can be activated if all the monsters in your constructed Deck are Dragon Type monsters and it contains 4 or more DARK Attribute monsters with 2500 ATK.",
+		"effect": "⬤ Make the original ATK of 1 face-up Level 7 DARK Attribute monster with 2500 ATK on your field become 2800 ATK until the end of this turn.\r ⬤ If the total ATK of the face-up Level 5 or higher monsters on your opponent\u0027s field is 1400/2800/4200 or more, add 1/2/3 \"The Dragon\", \"Twin Edge Phantom Dragon\", and/or \"Fusion\" from your Deck or Graveyard to your hand. (\"Twin Edge Phantom Dragon\" only once per Duel.)",
+		"effectType": "MULTICHOICE",
+		"isArchive": false,
+		"characters": [
+			702
+		],
+		"mentionedCards": [
+			16910,
+			20327,
+			16934
+		]
+	},
+	{
+		"id": 1822,
+		"name": "Handy Lady Mission",
+		"requirement": "Can be activated from turn 2 onward by sending \"Handy Lady\" from your hand or 1 face-up \"Handy Lady\" from your field to the Graveyard.",
+		"effect": "Add 1 \"Secret Order\" from your Deck or Graveyard to your hand.",
+		"effectType": "NORMAL",
+		"isArchive": true,
+		"mentionedCards": [
+			16670,
+			17212
+		]
+	},
+	{
+		"id": 1864,
 		"name": "Full Metarion Script",
 		"requirement": "Can be activated from turn 2 onward if all of the monsters in your constructed Deck are LIGHT Attribute monsters with 500 or 2000 DEF, and if there are 2 or more different Level 10 monsters in your Extra Deck.",
 		"effect": "⬤ Send 1 \"Imaginary Actor\" or \"Monster Reincarnation\" from your Deck to your Graveyard. (Each card once per Duel.)\n⬤ Add 1 \"Fusion\" from your Deck or Graveyard to your hand. (Once per Duel.)",
@@ -2440,7 +2453,7 @@
 		]
 	},
 	{
-		"id": 6102,
+		"id": 1866,
 		"name": "Hard Rock Overture",
 		"requirement": "Can be activated by sending 1 Level 7 or 8 monster from your hand to the Graveyard if all of the monsters in your constructed Deck and Extra Deck are LIGHT Attribute Fiend Type monsters.",
 		"effect": "Place up to 2 Level 7 or 8 monsters from your hand and/or Graveyard in face-up Defense Position. If it is turn 2 onward, you can also add 1 Level 7 or 8 monster from your Graveyard to your hand. While the monsters placed on the field using this effect are face-up, their battle positions can only be changed by card effects. This turn, monsters with an original Level of 7 or higher can attack directly only once.",
@@ -2452,7 +2465,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 6201,
+		"id": 1871,
 		"name": "Rush On - Cure Prodigy",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Dian Keto the Cure Prodigy\" to your Deck. (You can only have at most 3 copies.)",
@@ -2466,7 +2479,7 @@
 		]
 	},
 	{
-		"id": 6202,
+		"id": 1872,
 		"name": "Immi Special",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 Level 8 monster with 1000 DEF from your hand if all of the monsters in your constructed Deck are EARTH, WATER, or FIRE Attribute Aqua Type monsters, except those with 500 DEF.",
 		"effect": "Add up to 2 cards (Normal Monsters with 1200 or less ATK or 0 DEF, and/or \"Nuvia the Mischievous\", and/or \"Rainapolis\") from your Deck to your hand. Then, send 1 card from your hand to the Graveyard. This turn, your monsters can be treated as 2 Tributes for the Tribute Summon of Level 8 monsters with 1000 DEF in Attack Position.",
@@ -2481,7 +2494,7 @@
 		]
 	},
 	{
-		"id": 6203,
+		"id": 1873,
 		"name": "The Prodigy\u0027s Big Moment",
 		"requirement": "Can be activated during a turn you Normal or Special Summoned \"Dian Keto the Cure Prodigy\".",
 		"effect": "Add 1 \"Nuvia the Mischievous\" or \"Rainapolis\" from your Deck or Graveyard to your hand.",
@@ -2497,7 +2510,7 @@
 		]
 	},
 	{
-		"id": 6204,
+		"id": 1874,
 		"name": "Get Your Mind Right",
 		"requirement": "None",
 		"effect": "Make 1 face-up Level 8 Aqua Type monster you control gain 800 ATK until the end of this turn. If your LP are lower than your opponent\u0027s, gain 2000 LP. (Once per Duel.)",
@@ -2509,7 +2522,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 6205,
+		"id": 1875,
 		"name": "Destiny Draw: Cornful Blessings",
 		"requirement": "Can be activated from turn 2 onward before your normal draw. (Once per Duel if going first, twice per Duel if going second.)",
 		"effect": "Place 1 \"Cornful Charity\" from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
@@ -2523,7 +2536,7 @@
 		]
 	},
 	{
-		"id": 6206,
+		"id": 1876,
 		"name": "Neos Contact Draw",
 		"requirement": "Can be activated from turn 2 onward if all of the monsters in your constructed Deck are LIGHT Attribute Warrior Type monsters with 1300 or more ATK.",
 		"effect": "Send up to 2 cards (\"Elemental HERO Neos\", and/or \"Neo-Spacian Aqua Dolphin\", and/or \"Neo-Spacian Flare Scarab\") from your hand to the Graveyard, then draw that many cards. If you have \"Elemental HERO Neos\" in your Graveyard, you can also add 1 \"Hero Descent\" from your Graveyard to your hand. (Once per Duel.)",
@@ -2537,7 +2550,7 @@
 		]
 	},
 	{
-		"id": 6207,
+		"id": 1877,
 		"name": "Super-Dimensional Fighter Launch",
 		"requirement": "At the beginning of the Duel if your constructed Deck includes 15 or more Machine Type monsters with 800 DEF.",
 		"effect": "Add 3 \"Vic Viper Full Custom\" to your Extra Deck.",
@@ -2548,7 +2561,7 @@
 		]
 	},
 	{
-		"id": 6301,
+		"id": 1895,
 		"name": "Black Skull Rising",
 		"requirement": "Reveal 1 \"Red-Eyes Black Dragon\", \"Summoned Skull\", or \"Change Slime - Skull Dragon Mode\" from your hand from turn 2 onward if all of the Level 5 or higher monsters in your constructed Deck are \"Red-Eyes Black Dragon\" and \"Showdown Skull Archfiend\".",
 		"effect": "Add 2 Level 7 monsters from among \"Red-Eyes Moon Dragon\" and/or \"Change Slime - Skull Dragon Mode\" from your Deck or Graveyard to your hand, then send 1 card from your hand to the Graveyard.",
@@ -2562,7 +2575,7 @@
 		]
 	},
 	{
-		"id": 6401,
+		"id": 1896,
 		"name": "Power to Weave Hope",
 		"requirement": "Reveal 1 Level 8 monster from your hand if all of the Level 5 or higher monsters in your constructed Deck are Level 8 LIGHT Attribute monsters with 2500 ATK.",
 		"effect": "Make 1 monster on the field lose 900 ATK until the end of this turn. Then, you can apply the following effects.\n● Play up to 2 Level 8 Normal Monsters from your hand to your field.\n● If it is turn 2 onward, shuffle 1 monster from your field into your Deck, then play 1 Level 8 monster from your hand.",
@@ -2571,7 +2584,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 6501,
+		"id": 1913,
 		"name": "Set - Immi Field",
 		"requirement": "None",
 		"effect": "Set 1 \"Kingdom of Bubbles\" or \"Rainapolis\" from your Deck or Graveyard in your Field Zone. Then, you can add 1 \"Dian Keto the Cure Prodigy\" from your Deck or Graveyard to your hand. (Once per Duel.)",
@@ -2587,7 +2600,7 @@
 		]
 	},
 	{
-		"id": 6601,
+		"id": 1914,
 		"name": "Volcalize Burst Draw",
 		"requirement": "If the only monsters in your constructed Deck are FIRE Attribute Pyro/Aqua/Thunder Type monsters, send 2 cards from your hand, including a Level 10 monster, and the top card of your Deck to the Graveyard.",
 		"effect": "Draw 2 cards. If it is turn 2 onward, instead of drawing cards, you can add up to 2 Level 10 monsters from your Graveyard to your hand.",
@@ -2599,7 +2612,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 6602,
+		"id": 1915,
 		"name": "Emperor Aura",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 Level 5 or higher monster from your hand if all of the Level 5 or higher monsters in your constructed Deck have 2000/2400 ATK and 1000 DEF.",
 		"effect": "Add 1 \"The Emperor Realm\" from your Deck or Graveyard to your hand. If you have a face-up \"The Emperor Realm\" in your Field Zone, you can instead add 1 monster (excluding Legend Monsters) with 800/2000/2400 ATK and 1000 DEF from your Deck to your hand.",
@@ -2610,7 +2623,7 @@
 		]
 	},
 	{
-		"id": 6701,
+		"id": 1936,
 		"name": "Rush On - Air Formula Eagle",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Air Formula Eagle\" to your Deck. (You can only have at most 3 copies.)",
@@ -2624,7 +2637,7 @@
 		]
 	},
 	{
-		"id": 6702,
+		"id": 1937,
 		"name": "Air Formula Accelerator",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 Level 5 or higher monster from your hand if all of the monsters in your constructed Deck are WIND Attribute, and all of the Level 4 or higher monsters are \"Air Formula Eagle\" or Normal Monsters.",
 		"effect": "Send 2 \"Sky Dragon\" cards from outside your Deck to the Graveyard, then add up to 2 monsters from your Deck to your hand that are either Level 7 monsters, \"Cyber Falcon\", or \"Mecha Umbretta\" cards. Then, send 1 card from your hand or field to the Graveyard. Then, add 1 \"Following World\" from your Deck or Graveyard to your hand. (Once per Duel.)",
@@ -2642,7 +2655,7 @@
 		]
 	},
 	{
-		"id": 6703,
+		"id": 1938,
 		"name": "Turbo Destiny Draw",
 		"requirement": "Can be activated from turn 2 onward before your normal draw. (Twice per Duel if going first, thrice per Duel if going second.)",
 		"effect": "Place 1 WIND Attribute Normal Monster from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
@@ -2654,7 +2667,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 6704,
+		"id": 1939,
 		"name": "Rush On - Spice",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Spice the Elite Noodle Ninja\" to your Deck. (You can only have at most 3 copies.)",
@@ -2668,7 +2681,7 @@
 		]
 	},
 	{
-		"id": 6705,
+		"id": 1940,
 		"name": "#1: Dueling is Ramen",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 Level 7 or 8 monster from your hand during a turn in which you have not Fusion Summoned a monster, if all of the monsters in your constructed Deck are FIRE Attribute Pyro Type monsters, and all of the Level 5 or higher monsters have 0 DEF.",
 		"effect": "Add up to 2 monsters from your Deck and/or Graveyard to your hand that are either Normal Monsters, \"The Noodle Art of Flavor Shift\", or \"Fusion\" cards. Then, send 1 card from your hand to the Graveyard. This turn, you can only Fusion Summon once.",
@@ -2683,7 +2696,7 @@
 		]
 	},
 	{
-		"id": 6706,
+		"id": 1941,
 		"name": "Fire Frontline",
 		"requirement": "Can be activated from turn 2 onward.",
 		"effect": "Make 1 face-up FIRE Attribute monster you control gain ATK equal to [the number of FIRE Attribute Normal Monsters in your Graveyard] x 100 until the end of this turn. Then, add 1 FIRE Attribute Normal Monster from your Graveyard to your hand. (Twice per Duel).",
@@ -2698,7 +2711,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 6707,
+		"id": 1942,
 		"name": "Meteor Black Rising",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 \"Red-Eyes Black Dragon\" or \"Meteor Dragon\" from your hand if all of the Level 5 or higher monsters in your constructed Deck are \"Red-Eyes Black Dragon\", \"Meteor Dragon\", and/or \"Meteor Drake\" cards.",
 		"effect": "Add 1 \"Red-Eyes Black Dragon\", \"Meteor Dragon\", or \"Meteor Flare Fusion\" card from your Deck or Graveyard to your hand. (Each card once per Duel).",
@@ -2712,7 +2725,7 @@
 		]
 	},
 	{
-		"id": 6708,
+		"id": 1943,
 		"name": "Lilius Contact",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 3 \"Excutie Lilius\" cards to your Deck and 3 \"Excutie Lumière Frontier\" cards to your Extra Deck. (You can only have at most 3 copies of each card.)",
@@ -2724,7 +2737,7 @@
 		]
 	},
 	{
-		"id": 6801,
+		"id": 1954,
 		"name": "Alchemy Blaze",
 		"requirement": "From turn 2 onward, reveal 1 \"Chemicalized Salamander\", \"Chromatographagas\", or \"Ember the Super Assistant\" in your hand if all of the monsters in your Deck are FIRE Attribute Pyro Type monsters with 100 or more DEF.",
 		"effect": "Add 2 cards from your Deck and/or Graveyard to your hand (either Normal Monsters, monsters with 1500 DEF, or \"Fusion\"), then send 1 card from your hand to the Graveyard.",
@@ -2741,7 +2754,7 @@
 		]
 	},
 	{
-		"id": 6901,
+		"id": 1975,
 		"name": "Sevens Wonder Accel",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 \"Sevens Road Magician\", \"Swordsman of Roadstar\", \"Gearpold the Magically Armored Beast\", or \"Fusion\" from your hand if all of the Effect Monsters in your constructed Deck are Spellcaster Type.",
 		"effect": "Add 1 \"Sevens Road Magician\", \"Swordsman of Roadstar\", or \"Fusion\" from your Deck or Graveyard to your hand, then send 1 Level 6 or 7 Spellcaster Type monster from your Deck to the Graveyard.",
@@ -2758,7 +2771,7 @@
 		]
 	},
 	{
-		"id": 6902,
+		"id": 1976,
 		"name": "Darkness Returns",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 \"Dragon Knight of Darkness\", \"Evil Dragon of Darkness\", or \"Shadowbringer Dragon\" from your hand if all of the Level 7 or higher monsters in your constructed Deck are LIGHT, DARK, or EARTH Attribute Dragon Type with 2000 or more ATK.",
 		"effect": "Reveal 1 DARK Attribute High Dragon Type monster from your Extra Deck. Then, add 1 monster with a card name listed on it as material from your Deck or Graveyard to your hand. Then, you can send 1 card from your hand to the Graveyard. If you do, add 1 \"Fusion\" from your Deck or Graveyard to your hand.",
@@ -2775,7 +2788,7 @@
 		]
 	},
 	{
-		"id": 6903,
+		"id": 1977,
 		"name": "Requiem Contact",
 		"requirement": "Can be activated from turn 2 onward, if all of the monsters in your constructed Deck are DARK Attribute Galaxy Type monsters.",
 		"effect": "Place 1 \"Voidvelg Requiem\" from your Deck on top of your Deck. This turn, if you Tribute Summon \"Voidvelg Requiem\" in Attack Position, each monster on your field can be treated as 2 Tributes. Then, you can draw 1 card. (Once per Duel.)",
@@ -2789,7 +2802,7 @@
 		]
 	},
 	{
-		"id": 6904,
+		"id": 1978,
 		"name": "Destiny Draw: Divine Dragons",
 		"requirement": "Can be activated from turn 2 onward before your Normal Draw. (Once per Duel if going first, twice per Duel if going second.)",
 		"effect": "Place 1 \"Eternity Ether Dragon\" from your Deck on top of your Deck. During the Draw Phase this turn, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards. Once this turn, if you Tribute Summon \"Eternity Ether Dragon\" in Attack Position, each monster on your field can be treated as 2 Tributes.",
@@ -2800,7 +2813,7 @@
 		]
 	},
 	{
-		"id": 6905,
+		"id": 1979,
 		"name": "Illusion Execution",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 Level 5 or higher monster from your hand if all of the monsters in your constructed Deck are Spellcaster Type, and all Level 5 or higher monsters are \"Dark Magician\", \"Dark Magician Girl\", or \"Dark Eradicator Sorcerer\".",
 		"effect": "Excavate the top 3 cards of your Deck. You can add 1 Spell Card from the excavated cards to your hand, and send the remaining cards to the Graveyard. Then, you can send 1 \"Dark Magician\" from your Deck to the Graveyard. (Once per Duel.)",
@@ -2813,7 +2826,7 @@
 		]
 	},
 	{
-		"id": 7001,
+		"id": 1993,
 		"name": "Rush On - Bakhamut",
 		"requirement": "Activated at the beginning of the Duel.",
 		"effect": "Add 1 \"Destructor Wyrm Bakhamut\" to your Deck. (You can only have at most 3 copies.)",
@@ -2827,7 +2840,7 @@
 		]
 	},
 	{
-		"id": 7002,
+		"id": 1994,
 		"name": "Activated Wyrm of Black Metal",
 		"requirement": "From turn 2 onward, reveal 1 \"Destructor Wyrm Bakhamut\" or \"Destructor Soldier Helmet\" from your hand if all of the monsters in your Deck are Wyrm Type monsters.",
 		"effect": "Add up to 2 cards from your Deck or Graveyard to your hand (either Level 8 monsters, monsters with 400 DEF, \"Fusion\", Field Spell Cards, or Equip Spell Cards), then send 1 card from your hand to the Graveyard.",
@@ -2843,7 +2856,7 @@
 		]
 	},
 	{
-		"id": 7003,
+		"id": 1995,
 		"name": "Dangerous Exploration",
 		"requirement": "Can be activated during a turn you Normal or Special Summoned \"Destructor Wyrm Bakhamut\".",
 		"effect": "Add 1 \"Destructor Soldier Helmet\" or 1 Field Spell Card from your Deck or Graveyard to your hand.",
@@ -2858,7 +2871,7 @@
 		]
 	},
 	{
-		"id": 7004,
+		"id": 1996,
 		"name": "Destiny Draw: Primal Illusion",
 		"requirement": "Can be activated from turn 2 onward before your normal draw. (Once per Duel if going first, twice per Duel if going second.)",
 		"effect": "Place 1 Level 1 Wyrm Type monster from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
@@ -2870,7 +2883,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 7005,
+		"id": 1997,
 		"name": "Rumbling Land",
 		"requirement": "Can be activated during a turn you Normal or Special Summoned a monster with 2500 or more ATK.",
 		"effect": "Target 1 monster your opponent controls. If it is face-up, change it to face-down Defense Position. If it is in face-down Defense Position, change it to face-up Attack Position.",
@@ -2882,7 +2895,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 7006,
+		"id": 1998,
 		"name": "Heaven-Sent Skysavior Angel",
 		"requirement": "From turn 2 onward, reveal 1 \"Soleil, the Fairy of Skysavior\", \"Lua, the Fairy of Skysavior\", or \"Skysavior Watch\" from your hand.",
 		"effect": "Send up to 2 cards from your hand or field to the Graveyard, and then draw cards equal to the number of cards you sent to the Graveyard. Then, place 1 \"Fusion\" from your Deck or Graveyard on top of your Deck.",
@@ -2896,7 +2909,7 @@
 		]
 	},
 	{
-		"id": 7101,
+		"id": 2048,
 		"name": "Climax Omega",
 		"requirement": "Can be activated from turn 2 onward by revealing 1 Level 7 or higher monster or a Normal Monster from your hand if all the monsters in your constructed Deck are Psychic Type and all of the Level 7 or higher monsters are \"Prima Guitarna the Shining Superstar\" and/or \"Esperade the Smashing Superstar\".",
 		"effect": "Add up to 2 monsters that are Level 1, 4, or 7 LIGHT Attribute monsters, Normal Monsters, and/or \"Fusion\" from your Deck or Graveyard to your hand. Then, send 1 card from your hand to the Graveyard.",
@@ -2912,7 +2925,7 @@
 		]
 	},
 	{
-		"id": 7102,
+		"id": 2049,
 		"name": "Power Rush",
 		"requirement": "From turn 2 onward, revealing 1 monster with 2500 ATK from your hand if all of the monsters in your constructed Deck are Level 7 or below LIGHT Attribute Machine Type monsters with either 1600 or less ATK or 2400 or more ATK, and either 200 DEF or 1600 or more DEF.",
 		"effect": "Add up to 2 monsters (max. 1 each) with 200 DEF from your Deck to your hand. Then, send 1 card from your hand to the Graveyard.",
@@ -2924,7 +2937,7 @@
 		"mentionedCards": []
 	},
 	{
-		"id": 7103,
+		"id": 2050,
 		"name": "Set - Destructor Art - Total Destruction",
 		"requirement": "Once per Duel, if you oave a hace-up \"Destructor Wyrm Bakhamut\" monster on your field. r Duel",
 		"effect": "Set 1 \"Destructor Art - Total Destruction\" from your Deck or Graveyard in your Spell \u0026 Trap Zone.",
@@ -2936,6 +2949,169 @@
 		"mentionedCards": [
 			19124,
 			19135
+		]
+	},
+	{
+		"id": 2077,
+		"name": "Rush On - Cosmic String Noodryad",
+		"requirement": "Activated at the beginning of the Duel.",
+		"effect": "Add 1 \"Cosmic String Noodryad\" to your Deck. (You can only have at most 3 copies.)",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			724
+		],
+		"mentionedCards": [
+			15936
+		]
+	},
+	{
+		"id": 2078,
+		"name": "Hello from a Shining Star",
+		"requirement": "Can be activated by shuffling 2 monsters from your Graveyard into your Deck if all monsters in your constructed Deck are Pyro Type.",
+		"effect": "Choose 1 face-up monster on your field. This turn, if you Tribute Summon \"Cosmic String Noodryad\" in Attack Position, you can treat the chosen monster as 2 Tributes.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			724
+		],
+		"mentionedCards": [
+			15936
+		]
+	},
+	{
+		"id": 2079,
+		"name": "My Flavors Will Tantalize Your Taste Buds!",
+		"requirement": "Can be activated by shuffling 1 card from your hand into your Deck if all monsters in your constructed Deck are Pyro Type. (Once per Duel.)",
+		"effect": "Increase the Level of 1 face-up monster on your field by 4 until the end of your opponent\u0027s next turn. Then, you can Set 1 \"Chashooting Star\" from your Deck in your Spell \u0026 Trap Zone.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			724
+		],
+		"mentionedCards": [
+			15941
+		]
+	},
+	{
+		"id": 2080,
+		"name": "Black Hole Absorption",
+		"requirement": "Can be activated from turn 2 onward by revealing 1 monster in your hand if all monsters in your constructed Deck are Pyro Type and you Normal Summoned \"Cosmic String Noodryad\" this turn.",
+		"effect": "Add 1 Level 4 or lower monster or 1 \"Outer Space\" from your Deck to your hand.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			724
+		],
+		"mentionedCards": [
+			15936,
+			15940
+		]
+	},
+	{
+		"id": 2081,
+		"name": "The Power of the Cosmos",
+		"requirement": "Can be activated by revealing 1 \"Big Bang Egger\", \"Cosmoscallion\", or \"Galaxy Topping Troll\" in your hand.",
+		"effect": "Add 1 \"Outer Space\" or \"Chashooting Star\" from your Deck or Graveyard to your hand.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			724
+		],
+		"mentionedCards": [
+			15939,
+			15938,
+			15937,
+			15940,
+			15941
+		]
+	},
+	{
+		"id": 2082,
+		"name": "The Destiny Draw",
+		"requirement": "Can be activated from turn 2 onward before your normal draw. (Once per Duel if going first, twice per Duel if going second.)",
+		"effect": "Place 1 \"The Dragon\" from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			721
+		],
+		"mentionedCards": [
+			16910
+		]
+	},
+	{
+		"id": 2083,
+		"name": "Meteor Miracle Draw",
+		"requirement": "Can be activated from turn 2 onward before your normal draw. (Once per Duel if going first, twice per Duel if going second.)",
+		"effect": "Place 1 \"Fusion\" from your Deck or Graveyard on top of your Deck. In this Draw Phase, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			722
+		],
+		"mentionedCards": [
+			16934
+		]
+	},
+	{
+		"id": 2084,
+		"name": "Black Chaos Rising",
+		"requirement": "Can be activated from turn 2 onward by revealing 1 monster with 1200 ATK/1500 DEF or 1400 ATK/1200 DEF in your hand if your constructed Deck contains no Level 5 or higher monsters other than \"Dark Magician\" and \"Dark Magician Girl\", and your constructed Extra Deck contains only Ritual Monsters.",
+		"effect": "Add up to 2 cards from your Deck to your hand, choosing from \"Black Magic Ritual\", \"Ceremonial Gate\", monsters with 1200 ATK/1500 DEF, and/or monsters with 1400 ATK/1200 DEF. Then, send 1 card from your hand to the Graveyard.",
+		"effectType": "NORMAL",
+		"isArchive": true,
+		"mentionedCards": [
+			15410,
+			16371,
+			21597,
+			21598
+		]
+	},
+	{
+		"id": 2085,
+		"name": "Plasmatic Model Upgrade",
+		"requirement": "Can be activated from turn 2 onward by revealing 1 \"Plasmatic Model Braun\", \"Plasmatic Model Risteler\", or \"Plasmatic Model Lenoir\" in your hand if all monsters in your constructed Deck are Thunder Type.",
+		"effect": "Add 1 \"Plasmatic Model Play\", \"Plasmatic Model Docking\", or \"Plasmatic Model Maintenance\" from your Deck or Graveyard to your hand. (Each card once per Duel.)",
+		"effectType": "NORMAL",
+		"isArchive": true,
+		"mentionedCards": [
+			21667,
+			21666,
+			21665,
+			21702,
+			21701,
+			21700
+		]
+	},
+	{
+		"id": 2086,
+		"name": "Double Doom: IF Draw",
+		"requirement": "Can be activated from turn 2 onward before your normal draw if the only Level 5 or higher monsters in your constructed Deck are \"Illusion Strike Dragon Miragias\", \"Steel Strike Dragon Metagias\", and \"Multistrike Dragon Dragias\". (Twice per Duel if going first, three times per Duel if going second.)",
+		"effect": "Place 1 \"The Draco\" from your Deck on top of your Deck. During the Draw Phase this turn, if you would draw until you have 5 cards for your normal draw, instead draw until you have 6 cards. This turn, if you Tribute Summon a monster in Attack Position, each monster on your field can be treated as 2 Tributes.",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			702
+		],
+		"mentionedCards": [
+			15800,
+			16674,
+			15164
+		]
+	},
+	{
+		"id": 2087,
+		"name": "Lightning Spark",
+		"requirement": "Can be activated from turn 2 onward by revealing 1 Level 7 LIGHT Attribute Winged Beast Type monster in your hand if all Level 7 monsters with 2100 or more ATK in your constructed Deck are Spellcaster Type, Winged Beast Type, or Thunder Type.",
+		"effect": "Add 1 \"Lightning Voltcondor\" from your Deck or Graveyard to your hand. This turn, if you Tribute Summon \"Lightning Voltcondor\" in Attack Position, you can treat a monster on your field as 2 Tributes. (Once per Duel.)",
+		"effectType": "NORMAL",
+		"isArchive": false,
+		"characters": [
+			701
+		],
+		"mentionedCards": [
+			15427
 		]
 	}
 ]
