@@ -27074,7 +27074,14 @@
 		"inherentSummonCondition": "This card\u0027s name becomes \"Dark Magician\" while in the Graveyard.",
 		"requirement": "None",
 		"effect": "None",
-		"rarity": "UR"
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 8,
+			"atk": 2800,
+			"def": 2600,
+			"attribute": "DARK",
+			"race": "SPELLCASTER"
+		}
 	},
 	{
 		"id": 21589,
@@ -27085,6 +27092,13 @@
 		"requirement": "If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field.",
 		"effect": "Destroy 1 card on your opponent\u0027s field.",
 		"rarity": "SR",
+		"monsterInfo": {
+			"level": 7,
+			"atk": 2300,
+			"def": 2500,
+			"attribute": "DARK",
+			"race": "SPELLCASTER"
+		},
 		"cardObtain": [
 			"Chaos Ritual Summon (Mini Box)"
 		]
@@ -27098,6 +27112,13 @@
 		"requirement": "Send the top card of your Deck to the Graveyard.",
 		"effect": "This card gains 1000 ATK until the end of this turn. If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field, all face-up monsters on your field gain 500 ATK until the end of this turn.",
 		"rarity": "SR",
+		"monsterInfo": {
+			"level": 7,
+			"atk": 2300,
+			"def": 2500,
+			"attribute": "DARK",
+			"race": "WARRIOR"
+		},
 		"cardObtain": [
 			"Chaos Ritual Summon (Mini Box)"
 		]
@@ -27219,6 +27240,13 @@
 		"requirement": "None",
 		"effect": "None",
 		"rarity": "UR",
+		"monsterInfo": {
+			"level": 8,
+			"atk": 2800,
+			"def": 2600,
+			"attribute": "DARK",
+			"race": "SPELLCASTER"
+		},
 		"cardObtain": [
 			"Chaos Ritual Summon (Mini Box)"
 		]
@@ -27472,7 +27500,14 @@
 		"isLegend": false,
 		"requirement": "None",
 		"effect": "During your turn, this card gains ATK equal to [this card\u0027s Level] x 200.",
-		"rarity": "UR"
+		"rarity": "UR",
+		"monsterInfo": {
+			"level": 8,
+			"atk": 2400,
+			"def": 1600,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		}
 	},
 	{
 		"id": 21691,
@@ -27483,6 +27518,13 @@
 		"requirement": "During your Main Phase that you Special Summoned this card, shuffle 2 monsters from your Graveyard into the Deck.",
 		"effect": "Destroy 1 face-down card on your opponent\u0027s field.",
 		"rarity": "R",
+		"monsterInfo": {
+			"level": 8,
+			"atk": 2400,
+			"def": 1600,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
 		"cardObtain": [
 			"Chaos Ritual Summon (Mini Box)"
 		]
@@ -27496,6 +27538,13 @@
 		"requirement": "None",
 		"effect": "Face-down Spell/Trap Cards on your field cannot be destroyed by your opponent\u0027s card effects.",
 		"rarity": "R",
+		"monsterInfo": {
+			"level": 8,
+			"atk": 2700,
+			"def": 1600,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
 		"cardObtain": [
 			"Chaos Ritual Summon (Mini Box)"
 		]
@@ -27570,6 +27619,13 @@
 		"requirement": "None",
 		"effect": "During your turn, this card gains ATK equal to [this card\u0027s Level] x 200.",
 		"rarity": "UR",
+		"monsterInfo": {
+			"level": 8,
+			"atk": 2400,
+			"def": 1600,
+			"attribute": "LIGHT",
+			"race": "THUNDER"
+		},
 		"cardObtain": [
 			"Chaos Ritual Summon (Mini Box)"
 		]
