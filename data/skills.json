@@ -8,7 +8,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15150
@@ -22,7 +23,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15150,
@@ -37,7 +39,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			15164,
@@ -209,6 +212,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			704,
 			706,
 			709,
@@ -233,7 +237,9 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			702,
+			721,
 			706,
 			708,
 			709,
@@ -288,7 +294,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15206
@@ -303,7 +310,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15427
@@ -317,7 +325,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": []
 	},
@@ -330,7 +339,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": []
 	},
@@ -448,6 +458,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			704,
 			724,
 			904
@@ -463,6 +474,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			703
 		],
 		"mentionedCards": []
@@ -476,6 +488,7 @@
 		"isArchive": false,
 		"characters": [
 			702,
+			721,
 			704,
 			905
 		],
@@ -490,6 +503,7 @@
 		"isArchive": false,
 		"characters": [
 			702,
+			721,
 			703,
 			709,
 			902
@@ -505,6 +519,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			703,
 			713
 		],
@@ -519,6 +534,7 @@
 		"isArchive": false,
 		"characters": [
 			702,
+			721,
 			704,
 			705,
 			706,
@@ -538,6 +554,7 @@
 		"isArchive": false,
 		"characters": [
 			702,
+			721,
 			703,
 			705,
 			706
@@ -553,7 +570,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15159,
@@ -569,7 +587,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			15167
@@ -584,7 +603,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			15170
@@ -783,7 +803,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15207
@@ -798,7 +819,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": []
 	},
@@ -811,7 +833,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15185,
@@ -827,7 +850,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			16763
@@ -859,7 +883,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": []
 	},
@@ -1040,7 +1065,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			16674
@@ -1111,6 +1137,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			708,
 			709
 		],
@@ -1229,7 +1256,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": []
 	},
@@ -1293,7 +1321,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			15800,
@@ -1670,7 +1699,8 @@
 		"effectType": "MULTICHOICE",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			16905,
@@ -1687,7 +1717,8 @@
 		"effectType": "MULTICHOICE",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			16910,
@@ -1717,6 +1748,7 @@
 		"isArchive": false,
 		"characters": [
 			702,
+			721,
 			704
 		],
 		"mentionedCards": []
@@ -1731,7 +1763,9 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			702,
+			721,
 			704
 		],
 		"mentionedCards": [
@@ -1748,6 +1782,7 @@
 		"isArchive": false,
 		"characters": [
 			702,
+			721,
 			704,
 			706,
 			717
@@ -1766,6 +1801,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			703,
 			709
 		],
@@ -1783,6 +1819,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			704,
 			719,
 			907
@@ -1855,7 +1892,9 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			702,
+			721,
 			704,
 			705,
 			724,
@@ -1917,7 +1956,9 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			702,
+			721,
 			703,
 			709,
 			902
@@ -2021,6 +2062,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			709,
 			712,
 			713,
@@ -2107,7 +2149,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			16934
@@ -2121,7 +2164,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15150,
@@ -2171,7 +2215,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			15190,
@@ -2259,6 +2304,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			703,
 			717,
 			715
@@ -2371,6 +2417,7 @@
 		"isArchive": false,
 		"characters": [
 			701,
+			722,
 			704,
 			708,
 			709,
@@ -2416,7 +2463,8 @@
 		"effectType": "MULTICHOICE",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			16910,
@@ -2761,7 +2809,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15150,
@@ -2778,7 +2827,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			15167,
@@ -2932,7 +2982,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": []
 	},
@@ -3092,7 +3143,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			702
+			702,
+			721
 		],
 		"mentionedCards": [
 			15800,
@@ -3108,7 +3160,8 @@
 		"effectType": "NORMAL",
 		"isArchive": false,
 		"characters": [
-			701
+			701,
+			722
 		],
 		"mentionedCards": [
 			15427
