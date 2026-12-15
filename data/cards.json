@@ -23829,6 +23829,26 @@
 		]
 	},
 	{
+		"id": 19939,
+		"name": "Juspell Wizard",
+		"cardType": "EFFECT",
+		"effectType": "NORMAL",
+		"isLegend": false,
+		"requirement": "You have 10 or more Spell Cards in your Graveyard.",
+		"effect": "Shuffle 2 Spell Cards from your Graveyard into the Deck, and this card gains 500 ATK until the end of your opponent\u0027s next turn.",
+		"rarity": "SR",
+		"monsterInfo": {
+			"level": 4,
+			"atk": 1300,
+			"def": 600,
+			"attribute": "DARK",
+			"race": "SPELLCASTER"
+		},
+		"cardObtain": [
+			"Pick-a-Gift Campaign"
+		]
+	},
+	{
 		"id": 19948,
 		"name": "Black Skull Dragon",
 		"cardType": "FUSION",
@@ -27210,7 +27230,7 @@
 		"effectType": "NORMAL",
 		"isLegend": false,
 		"requirement": "None",
-		"effect": "Ritual Summon \"Magician of Black Chaos\" by sending monsters whose total Levels equal 8 or more from your hand or field to the Graveyard (cannot use additional monsters as material).",
+		"effect": "Ritual Summon \"Magician of Black Chaos\" by sending monsters whose total Levels equal 8 or more from your hand and/or field to the Graveyard (cannot use additional monsters as material).",
 		"rarity": "R",
 		"cardObtain": [
 			"Chaos Ritual Summon (Mini Box)"
