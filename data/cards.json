@@ -22683,7 +22683,10 @@
 		"isLegend": false,
 		"requirement": "When a monster on your field is destroyed by an opponent\u0027s card effect.",
 		"effect": "Special Summon 1 monster from your Graveyard face-up to your field. Then, if you have a High Dragon Type monster in your Graveyard, the monster Special Summoned by this effect gains 1000 ATK until the end of this turn.",
-		"rarity": "NPC"
+		"rarity": "UR",
+		"cardObtain": [
+			"Mission Circuit"
+		]
 	},
 	{
 		"id": 19570,
