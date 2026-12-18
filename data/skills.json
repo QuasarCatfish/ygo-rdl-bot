@@ -2486,9 +2486,9 @@
 	},
 	{
 		"id": 1864,
-		"name": "Full Metarion Script",
+		"name": "Fullmetarion Script",
 		"requirement": "Can be activated from turn 2 onward if all of the monsters in your constructed Deck are LIGHT Attribute monsters with 500 or 2000 DEF, and if there are 2 or more different Level 10 monsters in your Extra Deck.",
-		"effect": "⬤ Send 1 \"Imaginary Actor\" or \"Monster Reincarnation\" from your Deck to your Graveyard. (Each card once per Duel.)\n⬤ Add 1 \"Fusion\" from your Deck or Graveyard to your hand. (Once per Duel.)",
+		"effect": "⬤ Send 1 \"Imaginary Actor\" or \"Monster Reincarnation\" from your Deck to your Graveyard. (Each card once per Duel.)\r ⬤ Add 1 \"Fusion\" from your Deck or Graveyard to your hand. (Twice per Duel.)",
 		"effectType": "MULTICHOICE",
 		"isArchive": false,
 		"characters": [

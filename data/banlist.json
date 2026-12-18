@@ -446,5 +446,15 @@
 			"22430": "LIMIT3",
 			"22865": "LIMIT3"
 		}
+	},
+	{
+		"date": "2026-12-01",
+		"banlist": {
+			"19097": "UNLIMITED",
+			"19692": "UNLIMITED",
+			"20466": "UNLIMITED",
+			"21592": "LIMIT3",
+			"21593": "LIMIT3"
+		}
 	}
 ]
